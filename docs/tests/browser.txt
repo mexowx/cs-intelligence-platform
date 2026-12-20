@@ -1,0 +1,79 @@
+1440 900 priority bottom 850.71875
+KPI 0 203 cases
+KPI 1 204 cases
+KPI 2 291 cases
+KPI 3 154 cases
+KPI 4 9 cases
+1440 initiative 0 seven stages checked
+1440 initiative 1 seven stages checked
+1440 initiative 2 seven stages checked
+1440 0 Executive Overview overflow 0
+1440 1 VOC Intelligence overflow 0
+1440 2 Risk & Escalation overflow 0
+1440 3 Service Process Intelligence overflow 0
+1440 4 Partner Performance overflow 0
+1440 5 Innovation & Action Center overflow 0
+1440 6 IT-VOC & Systems Improvement overflow 0
+1440 7 HQ / RHQ Reporting overflow 0
+1440 8 Business Case & ROI overflow 0
+1440 9 AI Model Validation overflow 0
+1440 10 Data Management overflow 0
+Reimport vs. 2 Oct – 31 Oct · 296 opened · 291 resolved
+Open at 30 Nov, 23:59 PHT · Proposed targets
+1440 11 Settings & Governance overflow 0
+1440 12 About This Project overflow 0
+PASS 1440 no console or page errors
+1366 768 priority bottom 762.28125
+1366 initiative 0 seven stages checked
+1366 initiative 1 seven stages checked
+1366 initiative 2 seven stages checked
+1366 0 Executive Overview overflow 0
+1366 1 VOC Intelligence overflow 0
+1366 2 Risk & Escalation overflow 0
+1366 3 Service Process Intelligence overflow 0
+1366 4 Partner Performance overflow 0
+1366 5 Innovation & Action Center overflow 0
+1366 6 IT-VOC & Systems Improvement overflow 0
+1366 7 HQ / RHQ Reporting overflow 0
+1366 8 Business Case & ROI overflow 0
+1366 9 AI Model Validation overflow 0
+1366 10 Data Management overflow 0
+1366 11 Settings & Governance overflow 0
+1366 12 About This Project overflow 0
+PASS 1366 no console or page errors
+1280 800 priority bottom 751.640625
+1280 initiative 0 seven stages checked
+1280 initiative 1 seven stages checked
+1280 initiative 2 seven stages checked
+1280 0 Executive Overview overflow 0
+1280 1 VOC Intelligence overflow 0
+1280 2 Risk & Escalation overflow 0
+1280 3 Service Process Intelligence overflow 0
+1280 4 Partner Performance overflow 0
+1280 5 Innovation & Action Center overflow 0
+1280 6 IT-VOC & Systems Improvement overflow 0
+1280 7 HQ / RHQ Reporting overflow 0
+1280 8 Business Case & ROI overflow 0
+1280 9 AI Model Validation overflow 0
+1280 10 Data Management overflow 0
+1280 11 Settings & Governance overflow 0
+1280 12 About This Project overflow 0
+PASS 1280 no console or page errors
+390 844 priority bottom 1867.828125
+390 initiative 0 seven stages checked
+390 initiative 1 seven stages checked
+390 initiative 2 seven stages checked
+390 0 Executive Overview overflow 0
+390 1 VOC Intelligence overflow 0
+390 2 Risk & Escalation overflow 0
+390 3 Service Process Intelligence overflow 0
+390 4 Partner Performance overflow 0
+390 5 Innovation & Action Center overflow 0
+390 6 IT-VOC & Systems Improvement overflow 0
+390 7 HQ / RHQ Reporting overflow 0
+390 8 Business Case & ROI overflow 0
+390 9 AI Model Validation overflow 0
+390 10 Data Management overflow 0
+390 11 Settings & Governance overflow 0
+390 12 About This Project overflow 0
+PASS 390 no console or page errors

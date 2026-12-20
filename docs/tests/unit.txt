@@ -1,0 +1,50 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> cs-intelligence-platform@3.1.1 test
+> node --import tsx --test tests/*.test.ts tests/*.test.mjs
+
+✔ original coverage and referential integrity (3027.841409ms)
+✔ equal adjacent windows / distinct dates (0.173726ms)
+✔ all headline denominators (0.205429ms)
+✔ missing is neither detractor nor unsatisfied (0.111868ms)
+✔ risk has no future outcome or event fields (1.794066ms)
+✔ score capped and driver aware (0.429905ms)
+✔ 72 hours inclusive and +1 second outside (0.381653ms)
+✔ VOC counts reconcile at distinct grains (6.093903ms)
+✔ small signal suppression (0.527914ms)
+✔ all filter dimensions intersect (7.911924ms)
+✔ import dates, duplicate handling, chronology, PII and formula-like values (2.211127ms)
+✔ alias and header mappings (0.169737ms)
+✔ annual economics and zero denominators (0.166864ms)
+✔ seven bilingual reports share the KPI engine (9.711919ms)
+✔ Calendar days and case timestamps use a browser-independent UTC axis (2.680606ms)
+✔ Strict WebKit-style parsing still generates the same initiatives and dates (643.210493ms)
+✔ V2 dataset retained byte for byte (20.94079ms)
+✔ full cohort and complaint population are distinct (4.916939ms)
+✔ addendum timestamps and durations fit inside the existing wait (74.541793ms)
+✔ paired records have equal windows, stable IDs and valid clocks (72.847178ms)
+✔ all hypothesis populations reconcile (178.026827ms)
+✔ metric drill-downs reproduce sample sizes (9.163111ms)
+✔ RP pilot calculation from individual records (0.346391ms)
+✔ capacity excluded, cost units independent and forecast reconciled (286.419085ms)
+✔ zero uptake kills returns and no proxy benefit is claimed (122.304554ms)
+✔ shared shock changes comparison and adjusted change (176.790783ms)
+✔ no control group and empty selection hold decision (360.507672ms)
+✔ both management outputs reflect scenario updates (261.66418ms)
+✔ Every investigation links to a proposed control, owner, AI suggestion and a real scorecard goal (291.27593ms)
+✔ Targets in the investigation change with the selected scenario (6.450406ms)
+✔ signed sessions reject tampering and expiry (5.953473ms)
+✔ input schema requires explicit consent and caps text length (3.290238ms)
+✔ bounded request parser rejects oversized and malformed JSON (7.985391ms)
+✔ disabled public endpoint and cross-origin requests are blocked (2.360707ms)
+✔ live API requires valid authentication; missing quota configuration fails closed (1.856791ms)
+✔ mock provider output is schema and evidence validated; failures are explicit (14.293801ms)
+✔ durable limiter rejects exhausted counters and accepts an atomic allow result (2.345904ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15921.191015

@@ -1,0 +1,8 @@
+after 1440 identical pixels 
+impact 1440 identical pixels 
+after 1366 identical pixels 
+impact 1366 identical pixels 
+after 1280 identical pixels 
+impact 1280 identical pixels 
+after 390 changed bounds (38, 397, 358, 409)
+impact 390 changed bounds (14, 336, 377, 402)

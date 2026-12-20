@@ -1,0 +1,7 @@
+desktop-webkit webkit 26.5 1440 Europe/London production
+PASS 5 KPI drills, complaint bars, 5 SVG trend series and point drills
+PASS date range, 9 segment filters and reset
+PASS Guided Demo 1–7, back, finish
+PASS 3 initiatives × 7 stages, evidence, scenario reset, EN/KO
+PASS all 14 views, drill-downs, no page overflow
+PASS desktop-webkit no page or console errors

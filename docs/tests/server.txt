@@ -1,0 +1,25 @@
+1440 900 priority bottom 850.71875
+KPI 0 203 cases
+KPI 1 204 cases
+KPI 2 291 cases
+KPI 3 154 cases
+KPI 4 9 cases
+1440 initiative 0 seven stages checked
+1440 initiative 1 seven stages checked
+1440 initiative 2 seven stages checked
+1440 0 Executive Overview overflow 0
+1440 1 VOC Intelligence overflow 0
+1440 2 Risk & Escalation overflow 0
+1440 3 Service Process Intelligence overflow 0
+1440 4 Partner Performance overflow 0
+1440 5 Innovation & Action Center overflow 0
+1440 6 IT-VOC & Systems Improvement overflow 0
+1440 7 HQ / RHQ Reporting overflow 0
+1440 8 Business Case & ROI overflow 0
+1440 9 AI Model Validation overflow 0
+1440 10 Data Management overflow 0
+Reimport vs. 2 Oct – 31 Oct · 296 opened · 291 resolved
+Open at 30 Nov, 23:59 PHT · Proposed targets
+1440 11 Settings & Governance overflow 0
+1440 12 About This Project overflow 0
+PASS 1440 no console or page errors

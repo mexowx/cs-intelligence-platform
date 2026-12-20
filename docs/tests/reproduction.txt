@@ -1,0 +1,35 @@
+V3.1 browser diagnostics, before patch
+WebKit 26.5, iPhone 13 emulation
+Inputs: YYYY-MM-DDZ, YYYY-MM-DDT00:00Z, YYYY-MM-DD 00:00Z, YYYY-MM-DDT00:00:00Z on 2026-11-01.
+Date.parse results [nan, 1793491200000, 1793491200000, 1793491200000]
+Standalone: pageerror Invalid Date RangeError: Invalid Date
+
+Public URL
+https://cs-intelligence-chi.vercel.app/
+console RangeError: Invalid Date
+We couldn’t load this view
+
+Reload the synthetic demonstration or try again.
+
+Try again
+
+Controlled reproduction
+Port 3320 serves files fetched from the public deployment. Port 3321 serves the original Next.js production build. Only for the second arm of each pair, a diagnostic wrapper rewrites YYYY-MM-DDZ as YYYY-MM-DDT00:00:00.000Z. This wrapper is absent from the release.
+WebKit 26.5 http://127.0.0.1:3320/ test-only normalization False
+console RangeError: Invalid Date
+{'first': '2026-11-01Z', 'count': 4, 'stack': '@web-inspector://bootstrap.js:29:125\nr@http://127.0.0.1:3320/_next/static/chunks/app/page-5937950db0abde51.js:1:201\n@http://127.0.0.1:3320/_next/static/chunks/app/page-5937950db0abde51.js:1:4138344\nmap@[native code]\niv@http://127.0.0.1:3320/_next/static/chunks/app/page-5937950db0abde51.js:1:4138246\naz@http://127.0.0.1:3320/_next/static/ch'} We couldn’t load this view
+WebKit 26.5 http://127.0.0.1:3320/ test-only normalization True
+{'first': '2026-11-01Z', 'count': 634} Executive Overview
+vs. 2 Oct – 31 Oct · 296 opened · 291 resolved
+Open at 30 Nov, 23:59 PHT · Proposed targets ['53.7\nAttention', '82.4%\nAttention', '46.4%\nCritical', '59.1%\nCritical', '9\nAttention']
+4 min walkthrough · 1 / 7 · 25s
+Define the business gap　Across 154 mobile repair
+WebKit 26.5 http://127.0.0.1:3321/ test-only normalization False
+console RangeError: Invalid Date
+{'first': '2026-11-01Z', 'count': 4, 'stack': '@web-inspector://bootstrap.js:29:125\nr@http://127.0.0.1:3321/_next/static/chunks/app/page-0e980a359c668416.js:1:201\n@http://127.0.0.1:3321/_next/static/chunks/app/page-0e980a359c668416.js:1:4138344\nmap@[native code]\niv@http://127.0.0.1:3321/_next/static/chunks/app/page-0e980a359c668416.js:1:4138246\naz@http://127.0.0.1:3321/_next/static/ch'} We couldn’t load this view
+WebKit 26.5 http://127.0.0.1:3321/ test-only normalization True
+{'first': '2026-11-01Z', 'count': 634} Executive Overview
+vs. 2 Oct – 31 Oct · 296 opened · 291 resolved
+Open at 30 Nov, 23:59 PHT · Proposed targets ['53.7\nAttention', '82.4%\nAttention', '46.4%\nCritical', '59.1%\nCritical', '9\nAttention']
+4 min walkthrough · 1 / 7 · 25s
+Define the business gap　Across 154 mobile repair
