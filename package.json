@@ -1,0 +1,38 @@
+{
+  "name": "cs-intelligence-platform",
+  "version": "3.1.1",
+  "private": true,
+  "description": "Independent AI-powered Customer Satisfaction Strategy & Process Innovation Platform, designed and developed by Sua",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build --webpack",
+    "start": "next start --hostname 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts tests/*.test.mjs",
+    "generate:data": "node scripts/generate.mjs && node scripts/pilot.mjs",
+    "build:offline": "node scripts/build-offline.mjs",
+    "validate": "npm run test && npm run typecheck && npm run build && npm run build:offline"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "lucide-react": "^0.468.0",
+    "zod": "^4.3.6",
+    "papaparse": "^5.5.3",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/papaparse": "^5.3.16",
+    "typescript": "^5.9.3",
+    "tsx": "^4.21.0",
+    "esbuild": "^0.27.0"
+  },
+  "type": "module"
+}

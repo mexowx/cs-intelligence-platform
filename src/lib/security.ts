@@ -1,0 +1,20 @@
+import {createHmac,randomBytes,timingSafeEqual} from 'node:crypto';
+export class HTTPError extends Error{constructor(public status:number,message:string){super(message);}}
+export function sameOrigin(request:Request){const origin=request.headers.get('origin');if(!origin||origin!==new URL(request.url).origin)throw new HTTPError(403,'Same-origin request required.');}
+export async function readJSON(request:Request,max=18000){if(!request.headers.get('content-type')?.startsWith('application/json'))throw new HTTPError(415,'JSON input required.');if(Number(request.headers.get('content-length')||0)>max)throw new HTTPError(413,'Request is too large.');const reader=request.body?.getReader();if(!reader)throw new HTTPError(400,'Missing request body.');let size=0;const chunks:Uint8Array[]=[];for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>max){await reader.cancel();throw new HTTPError(413,'Request is too large.');}chunks.push(value);}try{return JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{throw new HTTPError(400,'Invalid JSON.');}}
+export function secureEqual(a:string,b:string){const x=Buffer.from(a),y=Buffer.from(b);return x.length===y.length&&timingSafeEqual(x,y);}
+function sessionSecret(){const s=process.env.SESSION_SECRET;if(!s||s.length<32)throw new HTTPError(503,'Owner authentication is not configured.');return s;}
+export function issueSession(now=Date.now()){const body=Buffer.from(JSON.stringify({expires:now+30*60*1000,nonce:randomBytes(16).toString('hex')})).toString('base64url');return `${body}.${createHmac('sha256',sessionSecret()).update(body).digest('base64url')}`;}
+export function validSession(token:string,now=Date.now()){try{const [body,sig]=token.split('.');if(!body||!sig)return false;const expected=createHmac('sha256',sessionSecret()).update(body).digest('base64url');if(!secureEqual(expected,sig))return false;const value=JSON.parse(Buffer.from(body,'base64url').toString());return value.expires>now&&value.expires<=now+30*60*1000;}catch{return false;}}
+export function tokenFrom(request:Request){return request.headers.get('cookie')?.split(';').map(s=>s.trim()).find(s=>s.startsWith('cs_owner='))?.slice(9)||'';}
+const limiterScript=`local allowed=1; for i,key in ipairs(KEYS) do local n=redis.call('INCR',key); if n==1 then redis.call('EXPIRE',key,tonumber(ARGV[i*2])) end; if n>tonumber(ARGV[i*2-1]) then allowed=0 end end; return allowed`;
+export async function enforceQuota(kind:'auth'|'ai'){
+ const url=process.env.UPSTASH_REDIS_REST_URL,token=process.env.UPSTASH_REDIS_REST_TOKEN;
+ if(!url||!token||!/^https:\/\/[^/]+\.upstash\.io\/?$/.test(url))throw new HTTPError(503,'Live AI requires configured durable usage limits. Demonstration mode remains available.');
+ const now=Date.now(),hour=Math.floor(now/3600000),day=Math.floor(now/86400000);
+ const hourly=kind==='auth'?30:Math.min(20,Math.max(1,Number(process.env.AI_HOURLY_LIMIT)||10));
+ const daily=kind==='auth'?100:Math.min(100,Math.max(1,Number(process.env.AI_DAILY_LIMIT)||50));
+ let response:Response;try{response=await fetch(url,{method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify(['EVAL',limiterScript,'2',`cs:${kind}:hour:${hour}`,`cs:${kind}:day:${day}`,String(hourly),'3700',String(daily),'86500']),signal:AbortSignal.timeout(4500),cache:'no-store'});}catch{throw new HTTPError(503,'Usage controls are unavailable. Live AI is paused.');}
+ if(!response.ok)throw new HTTPError(503,'Usage controls are unavailable. Live AI is paused.');const b=await response.json();if(b.error||b.result===undefined)throw new HTTPError(503,'Usage controls could not be verified.');if(Number(b.result)!==1)throw new HTTPError(429,'Usage limit reached. Please use demonstration mode.');
+}
+export function apiError(e:unknown){const status=e instanceof HTTPError?e.status:503;return Response.json({error:e instanceof HTTPError?e.message:'Live processing is unavailable. Use the labeled demonstration mode.'},{status,headers:{'Cache-Control':'no-store'}});}
