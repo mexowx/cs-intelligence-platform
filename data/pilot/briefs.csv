@@ -1,0 +1,81 @@
+﻿initiative,lang,section,text
+RP-01,ko,RP-01 · 부품 배정 및 수리 기간 개선,가상 분석 · 기준 기간 2026-11-01 – 2026-11-30 · 모의 운영 2026-12-15 – 2027-01-13
+RP-01,ko,경영 현안,모바일 수리 154건 중 63건이 72시간을 초과했습니다.
+RP-01,ko,분석 근거,55건의 지연 수리에서 부품 대기가 24시간 이상이었습니다. 부품 관련 신규 불만 37 → 74
+RP-01,ko,원인 검증,모의 검토 완료 0 / 7건. 실제 원인은 별도 검증이 필요합니다.
+RP-01,ko,개선안,재고를 먼저 배정하고 출고 기록으로 예정일을 확인합니다. 변경 시 고객에게 안내하고 24시간 이상 대기한 건은 상신합니다.
+RP-01,ko,추진 현황,부품물류팀 · 2026-12-02 · 완료 단계 0/6 · UAT 0/3 · 장애 요인 등록 내역 없음
+RP-01,ko,시범군 및 비교군,71 / 83건 · 시범군 기준으로 산출
+RP-01,ko,핵심 지표,72시간 내 수리율 59.2% → 76.1% · 목표 85.0% · 비교군 대비 변화 +16.9 pp
+RP-01,ko,고객 및 운영 영향,CSAT 77.1% → 81.3% · 대기 시간 62.0 → 43.1 h
+RP-01,ko,첫해 예상 효과,"순편익 ₱33,768 · ROI 95.4% · 인력 재배치 효과 제외"
+RP-01,ko,민감도 검토,"목표 달성까지 기한 내 완료 7건이 더 필요합니다. 긴급 배송비 절감 가정을 제외하면 첫해 순편익은 −₱25,119입니다."
+RP-01,ko,판단 근거,핵심 목표 미달
+RP-01,ko,경영진 요청 사항,수정 후 재검증 · 재고 부족 건을 확인하고 선배정 절차를 검토해 주시기 바랍니다.
+RP-01,ko,승인 현황,경영진 대기 · 재무 대기 · 실제 성과로 확정된 수치가 아닙니다.
+RP-01,en,RP-01 · Repair & Parts Optimization,Synthetic analysis · baseline 2026-11-01 – 2026-11-30 · simulated post 2026-12-15 – 2027-01-13
+RP-01,en,Business problem,63 of 154 mobile repairs exceeded 72 hours.
+RP-01,en,Evidence,55 late cases waited ≥24h for parts. New parts complaints 37 → 74
+RP-01,en,Investigation,Simulated checks signed off: 0 / 7. Causal evidence still required.
+RP-01,en,Process change,Check parts availability and revise ETAs. Approve a daily allocation review.
+RP-01,en,Implementation,Parts Logistics · 2026-12-02 · Milestones 0/6 · UAT 0/3 · Blocker None logged
+RP-01,en,Pilot / comparison,71 / 83 closures · no expansion assumed
+RP-01,en,Primary measure,Mobile ≤72h 59.2% → 76.1% · target 85.0% · adjusted change +16.9 pp
+RP-01,en,Customer / operations,CSAT 77.1% → 81.3% · wait 62.0 → 43.1 h
+RP-01,en,Projected year one,"Cash net ₱33,768 · ROI 95.4% · capacity excluded"
+RP-01,en,Sensitivity,"7 additional on-time closures needed. Excluding assumed freight savings, year-one net is −₱25,119."
+RP-01,en,Decision rationale,Primary target missed
+RP-01,en,Management request,Modify · Check residual stock shortages and test earlier reservation.
+RP-01,en,Approval,Management Pending · Finance Pending · No realized benefits.
+QW-02,ko,QW-02 · 제품 품질 및 보증 심사 개선,가상 분석 · 기준 기간 2026-11-01 – 2026-11-30 · 모의 운영 2026-12-15 – 2027-01-13
+QW-02,ko,경영 현안,신규 불만 150건 중 59건이 품질 또는 보증 관련 건입니다.
+QW-02,ko,분석 근거,9건에서 재수리 이력이 확인됐습니다.
+QW-02,ko,원인 검증,모의 검토 완료 0 / 4건. 실제 원인은 별도 검증이 필요합니다.
+QW-02,ko,개선안,증상과 보증 근거를 대조하고 수리 후 동일 증상을 재검사합니다.
+QW-02,ko,추진 현황,기술품질팀 · 2026-12-05 · 완료 단계 0/6 · UAT 0/3 · 장애 요인 등록 내역 없음
+QW-02,ko,시범군 및 비교군,91 / 96건 · 시범군 기준으로 산출
+QW-02,ko,핵심 지표,재수리율 7.7% → 4.4% · 목표 4.7% · 비교군 대비 변화 -3.3 pp
+QW-02,ko,고객 및 운영 영향,CSAT 74.6% → 77.8% · 대기 시간 62.5 → 58.9 h
+QW-02,ko,첫해 예상 효과,"순편익 ₱32,402 · ROI 139.7% · 인력 재배치 효과 제외"
+QW-02,ko,판단 근거,생산성 하락
+QW-02,ko,경영진 요청 사항,수정 후 재검증 · 검토 대상 선별을 통해 품질 심사 시간을 줄이는 방안을 검토해 주시기 바랍니다.
+QW-02,ko,승인 현황,경영진 대기 · 재무 대기 · 실제 성과로 확정된 수치가 아닙니다.
+QW-02,en,QW-02 · Product Quality & Warranty Intelligence,Synthetic analysis · baseline 2026-11-01 – 2026-11-30 · simulated post 2026-12-15 – 2027-01-13
+QW-02,en,Business problem,59 of 150 complaints involved quality or coverage.
+QW-02,en,Evidence,9 cases carried a prior repair flag.
+QW-02,en,Investigation,Simulated checks signed off: 0 / 4. Causal evidence still required.
+QW-02,en,Process change,Audit repeat faults and coverage decisions. Authorize a model-level case audit.
+QW-02,en,Implementation,Technical Quality · 2026-12-05 · Milestones 0/6 · UAT 0/3 · Blocker None logged
+QW-02,en,Pilot / comparison,91 / 96 closures · no expansion assumed
+QW-02,en,Primary measure,Repeat repair 7.7% → 4.4% · target 4.7% · adjusted change -3.3 pp
+QW-02,en,Customer / operations,CSAT 74.6% → 77.8% · wait 62.5 → 58.9 h
+QW-02,en,Projected year one,"Cash net ₱32,402 · ROI 139.7% · capacity excluded"
+QW-02,en,Decision rationale,Productivity declined
+QW-02,en,Management request,Modify · Reduce manual review time with risk-based QA sampling.
+QW-02,en,Approval,Management Pending · Finance Pending · No realized benefits.
+CR-03,ko,CR-03 · 고객 재문의 및 인계 절차 개선,가상 분석 · 기준 기간 2026-11-01 – 2026-11-30 · 모의 운영 2026-12-15 – 2027-01-13
+CR-03,ko,경영 현안,신규 불만 150건 중 80건에서 재문의가 발생했습니다.
+CR-03,ko,분석 근거,31건은 두 개 이상의 채널을 이용했습니다.
+CR-03,ko,원인 검증,모의 검토 완료 0 / 4건. 실제 원인은 별도 검증이 필요합니다.
+CR-03,ko,개선안,인계 시 담당자와 회신 기한을 지정하고 미회신 건은 상급자에게 알립니다.
+CR-03,ko,추진 현황,고객지원팀 · 2026-12-01 · 완료 단계 0/6 · UAT 0/3 · 장애 요인 등록 내역 없음
+CR-03,ko,시범군 및 비교군,135 / 156건 · 시범군 기준으로 산출
+CR-03,ko,핵심 지표,재문의율 31.9% → 17.8% · 목표 23.9% · 비교군 대비 변화 -14.1 pp
+CR-03,ko,고객 및 운영 영향,CSAT 80.2% → 84.4% · 대기 시간 47.9 → 44.1 h
+CR-03,ko,첫해 예상 효과,"순편익 ₱22,740 · ROI 149.4% · 인력 재배치 효과 제외"
+CR-03,ko,판단 근거,모의 운영 수치 기준 충족
+CR-03,ko,경영진 요청 사항,단계적 확대 검토 · 교대조별 고객 회신 체계 확대를 검토해 주시기 바랍니다.
+CR-03,ko,승인 현황,경영진 대기 · 재무 대기 · 실제 성과로 확정된 수치가 아닙니다.
+CR-03,en,CR-03 · Customer Resolution & Proactive Care,Synthetic analysis · baseline 2026-11-01 – 2026-11-30 · simulated post 2026-12-15 – 2027-01-13
+CR-03,en,Business problem,80 of 150 complaints involved repeat contact.
+CR-03,en,Evidence,31 cases crossed channels.
+CR-03,en,Investigation,Simulated checks signed off: 0 / 4. Causal evidence still required.
+CR-03,en,Process change,Assign one owner and a callback deadline. Pilot a callback at each handoff.
+CR-03,en,Implementation,Customer Care · 2026-12-01 · Milestones 0/6 · UAT 0/3 · Blocker None logged
+CR-03,en,Pilot / comparison,135 / 156 closures · no expansion assumed
+CR-03,en,Primary measure,Repeat contact 31.9% → 17.8% · target 23.9% · adjusted change -14.1 pp
+CR-03,en,Customer / operations,CSAT 80.2% → 84.4% · wait 47.9 → 44.1 h
+CR-03,en,Projected year one,"Cash net ₱22,740 · ROI 149.4% · capacity excluded"
+CR-03,en,Decision rationale,Pilot gates met
+CR-03,en,Management request,Scale · Test callback coverage across additional shifts.
+CR-03,en,Approval,Management Pending · Finance Pending · No realized benefits.

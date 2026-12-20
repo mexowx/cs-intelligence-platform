@@ -1,0 +1,1265 @@
+﻿initiative,id,arm,period,center,region,model,division,service,repair,closedDay,hours,limit,waiting,parts,warranty,handover,complaint,repeat,extra,expedite,nps,csat,minutes,applied,prompt,removedHours,shockHours,scenario,slaMet
+RP-01,CS-03267,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-01,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+RP-01,CS-03278,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,62,72,45,1,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03282,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03285,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03286,Pilot,Baseline,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-01,40,72,24,5,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03288,Pilot,Baseline,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-06,183,72,163,131,17,3,1,0,0,1,2,3,24,0,0,0,0,Synthetic,0
+RP-01,CS-03289,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-04,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03290,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-06,159,72,140,107,1,23,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03293,Comparison,Baseline,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-02,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03294,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-02,67,72,52,3,32,5,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03297,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-06,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03300,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-02,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03301,Pilot,Baseline,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-03,74,72,52,9,29,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03305,Pilot,Baseline,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-09,180,72,160,129,1,17,1,0,1,1,7,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03306,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-03,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03310,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03313,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-03,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03314,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,124,72,103,75,1,18,1,1,3,1,4,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03316,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-05,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03317,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-03,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03318,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-08,146,72,128,67,19,35,1,0,3,1,9,4,48,0,0,0,0,Synthetic,0
+RP-01,CS-03322,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,138,72,124,82,1,4,1,0,0,0,,4,24,0,0,0,0,Synthetic,0
+RP-01,CS-03323,Pilot,Baseline,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-07,119,72,100,73,16,5,1,0,0,1,8,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03324,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03325,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-05,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03326,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-10,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03327,Pilot,Baseline,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,69,72,50,7,1,31,0,0,1,0,9,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03328,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-06,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03329,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-05,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03330,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-05,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03331,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-05,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+RP-01,CS-03332,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-09,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+RP-01,CS-03333,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-05,60,72,38,1,1,23,1,0,3,0,,,48,0,0,0,0,Synthetic,1
+RP-01,CS-03334,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-06,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03336,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-07,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+RP-01,CS-03338,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-09,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+RP-01,CS-03344,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-05,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03346,Comparison,Baseline,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03347,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03348,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-08,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03349,Pilot,Baseline,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-07,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03350,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-10,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+RP-01,CS-03351,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-10,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+RP-01,CS-03352,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-07,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03353,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-07,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03354,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-07,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03356,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-11,125,72,104,57,1,37,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03358,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-08,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03361,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-08,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03362,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-08,32,72,14,1,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03365,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-09,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03366,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,148,72,130,97,1,27,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+RP-01,CS-03367,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-09,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03369,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-08,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03370,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-10,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03373,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03375,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-11,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+RP-01,CS-03377,Comparison,Baseline,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-10,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03378,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-11,68,72,48,10,1,29,0,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03379,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-16,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03381,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-15,155,72,134,108,1,19,1,0,2,1,4,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03382,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-14,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+RP-01,CS-03384,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-13,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03387,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-11,39,72,18,6,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03388,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-12,70,72,48,9,23,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03392,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-11,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03393,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-16,166,72,153,113,17,12,1,0,1,1,10,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03395,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-12,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03397,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-12,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03399,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+RP-01,CS-03400,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-15,123,72,110,71,14,20,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+RP-01,CS-03401,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-12,46,72,33,10,11,3,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03404,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-16,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03406,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-17,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03407,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-13,60,72,46,3,25,7,1,0,0,0,3,3,24,0,0,0,0,Synthetic,1
+RP-01,CS-03409,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-16,118,72,101,54,1,36,1,0,3,1,1,2,48,0,0,0,0,Synthetic,0
+RP-01,CS-03410,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,113,72,91,64,13,7,1,1,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03412,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,53,72,36,2,1,23,0,0,3,0,10,,48,0,0,0,0,Synthetic,1
+RP-01,CS-03413,Comparison,Baseline,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-14,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03416,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,32,72,17,4,1,7,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03420,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03421,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-16,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03422,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-17,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+RP-01,CS-03423,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-14,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03425,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03428,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,115,72,101,70,1,20,1,1,1,0,10,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03430,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+RP-01,CS-03431,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-16,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+RP-01,CS-03432,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-18,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03434,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-22,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+RP-01,CS-03435,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-18,90,72,74,11,22,34,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03437,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-20,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+RP-01,CS-03438,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,114,72,98,86,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03439,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-16,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03440,Pilot,Baseline,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,39,72,22,5,1,7,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03442,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-16,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03443,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-21,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03446,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-17,35,72,20,7,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03447,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-21,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03449,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-22,159,72,140,68,31,35,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03450,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-17,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03451,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-17,55,72,37,11,1,14,1,0,1,0,,,32,0,0,0,0,Synthetic,1
+RP-01,CS-03453,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,116,72,94,78,1,7,1,0,0,1,2,1,24,0,0,0,0,Synthetic,0
+RP-01,CS-03456,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-18,43,72,30,12,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03460,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-18,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03461,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-18,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03464,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-20,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03466,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,203,72,182,124,24,26,1,0,3,1,8,4,48,0,0,0,0,Synthetic,0
+RP-01,CS-03469,Pilot,Baseline,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-22,127,72,107,78,16,5,1,1,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03470,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-20,60,72,39,9,16,6,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03471,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-22,112,72,95,76,1,5,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03472,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03474,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-20,42,72,26,12,1,2,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03476,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-21,81,72,60,12,1,7,1,0,0,0,7,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03477,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-20,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03480,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-21,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03483,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-24,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+RP-01,CS-03484,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-20,33,72,14,2,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03491,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-21,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03495,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-22,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03497,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-22,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03499,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03501,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,97,72,75,11,1,26,1,0,1,0,3,1,32,0,0,0,0,Synthetic,0
+RP-01,CS-03505,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,65,72,51,4,1,36,1,0,1,0,10,5,32,0,0,0,0,Synthetic,1
+RP-01,CS-03508,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-23,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03509,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-23,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03510,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-23,38,72,24,10,1,6,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03512,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-26,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03514,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-28,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03516,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03518,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03519,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+RP-01,CS-03521,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-27,124,72,111,91,1,13,1,0,1,1,3,2,32,0,0,0,0,Synthetic,0
+RP-01,CS-03524,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-25,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+RP-01,CS-03527,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-28,110,72,94,60,1,22,1,0,2,1,5,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03531,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-28,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+RP-01,CS-03532,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03535,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-30,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+RP-01,CS-03538,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-30,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03544,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-27,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03547,Comparison,Baseline,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-27,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03548,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-26,28,72,11,3,1,2,1,1,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03550,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-28,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03551,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-29,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03552,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-27,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03554,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-27,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03558,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-30,93,72,76,54,1,16,1,0,2,1,1,1,40,0,0,0,0,Synthetic,0
+RP-01,CS-03559,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-27,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03560,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-27,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03562,Comparison,Baseline,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-28,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03564,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-29,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03570,Comparison,Baseline,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-29,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03572,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-29,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03578,Comparison,Baseline,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-30,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03267,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-15,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+RP-01,CS-03278,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,62,72,45,1,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03282,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03285,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03286,Pilot,Simulated post,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-15,40,72,24,5,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03288,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-20,70,72,50,18,17,3,0,0,0,0,4,4,26,1,0,113,0,Synthetic,1
+RP-01,CS-03289,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-18,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03290,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-20,70,72,51,18,1,23,0,0,2,0,10,5,44,1,1,89,0,Synthetic,1
+RP-01,CS-03293,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-16,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03294,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-16,67,72,52,3,32,5,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03297,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-20,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03300,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-16,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03301,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-17,74,72,52,9,29,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03305,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-23,69,72,49,18,1,17,0,0,1,0,9,5,34,1,0,111,0,Synthetic,1
+RP-01,CS-03306,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-17,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03310,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03313,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-17,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03314,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,82,72,61,33,1,18,1,1,2,1,6,4,44,1,1,42,0,Synthetic,0
+RP-01,CS-03316,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-19,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03317,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-17,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03318,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-22,97,72,79,18,19,35,0,0,2,0,10,5,44,1,1,49,0,Synthetic,0
+RP-01,CS-03322,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,74,72,60,18,1,4,0,0,0,0,,5,28,1,1,64,0,Synthetic,0
+RP-01,CS-03323,Pilot,Simulated post,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-12-21,78,72,59,32,16,5,1,0,0,1,10,5,28,1,1,41,0,Synthetic,0
+RP-01,CS-03324,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03325,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-19,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03326,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-24,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03327,Pilot,Simulated post,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,69,72,50,7,1,31,0,0,1,0,9,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03328,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-20,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03329,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-19,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03330,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-19,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03331,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-19,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+RP-01,CS-03332,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-23,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+RP-01,CS-03333,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-12-19,60,72,38,1,1,23,1,0,3,0,,,48,0,0,0,0,Synthetic,1
+RP-01,CS-03334,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-20,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03336,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-21,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+RP-01,CS-03338,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-23,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+RP-01,CS-03344,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-19,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03346,Comparison,Simulated post,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03347,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03348,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-22,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03349,Pilot,Simulated post,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-21,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03350,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-24,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+RP-01,CS-03351,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-24,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+RP-01,CS-03352,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-21,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03353,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-21,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03354,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-21,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03356,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-25,86,72,65,18,1,37,0,0,0,0,10,5,28,1,1,39,0,Synthetic,0
+RP-01,CS-03358,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-22,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03361,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-22,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03362,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-22,32,72,14,1,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03365,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-23,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03366,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,69,72,51,18,1,27,0,0,1,0,,,36,1,1,79,0,Synthetic,1
+RP-01,CS-03367,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-23,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03369,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-22,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03370,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-24,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03373,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03375,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-25,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+RP-01,CS-03377,Comparison,Simulated post,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-24,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03378,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-25,68,72,48,10,1,29,0,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03379,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-30,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03381,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-29,65,72,44,18,1,19,0,0,1,0,6,3,36,1,1,90,0,Synthetic,1
+RP-01,CS-03382,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-28,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+RP-01,CS-03384,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-27,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03387,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-25,39,72,18,6,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03388,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-26,70,72,48,9,23,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03392,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-25,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03393,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-30,103,72,90,50,17,12,1,0,1,1,10,5,34,1,0,63,0,Synthetic,0
+RP-01,CS-03395,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-26,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03397,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-26,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03399,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+RP-01,CS-03400,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-29,83,72,70,31,14,20,1,0,1,1,,,36,1,1,40,0,Synthetic,0
+RP-01,CS-03401,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-26,46,72,33,10,11,3,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03404,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-30,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03406,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-31,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+RP-01,CS-03407,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-27,60,72,46,3,25,7,1,0,0,0,3,3,24,0,0,0,0,Synthetic,1
+RP-01,CS-03409,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-30,88,72,71,24,1,36,1,0,2,1,3,3,44,1,1,30,0,Synthetic,0
+RP-01,CS-03410,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,77,72,55,28,13,7,1,1,0,0,,,26,1,0,36,0,Synthetic,0
+RP-01,CS-03412,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,53,72,36,2,1,23,0,0,3,0,10,,48,0,0,0,0,Synthetic,1
+RP-01,CS-03413,Comparison,Simulated post,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-28,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03416,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,32,72,17,4,1,7,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03420,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03421,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-30,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03422,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-31,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+RP-01,CS-03423,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-28,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03425,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03428,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,63,72,49,18,1,20,0,1,0,0,10,5,28,1,1,52,0,Synthetic,1
+RP-01,CS-03430,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+RP-01,CS-03431,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-30,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+RP-01,CS-03432,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-01,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+RP-01,CS-03434,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-05,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+RP-01,CS-03435,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-01,90,72,74,11,22,34,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+RP-01,CS-03437,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-03,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+RP-01,CS-03438,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,66,72,50,38,1,5,1,0,0,0,,,28,1,1,48,0,Synthetic,1
+RP-01,CS-03439,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-30,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03440,Pilot,Simulated post,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,39,72,22,5,1,7,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03442,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-30,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03443,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-04,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03446,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-31,35,72,20,7,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03447,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-04,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03449,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-05,109,72,90,18,31,35,0,0,2,0,,,44,1,1,50,0,Synthetic,0
+RP-01,CS-03450,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-12-31,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03451,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-31,55,72,37,11,1,14,1,0,1,0,,,32,0,0,0,0,Synthetic,1
+RP-01,CS-03453,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,56,72,34,18,1,7,0,0,0,0,4,2,28,1,1,60,0,Synthetic,1
+RP-01,CS-03456,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-01,43,72,30,12,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03460,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-01,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03461,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-01,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03464,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-03,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03466,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,203,72,182,124,24,26,1,0,3,1,8,4,48,0,0,0,0,Synthetic,0
+RP-01,CS-03469,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2027-01-05,84,72,64,35,16,5,1,1,0,1,,,28,1,1,43,0,Synthetic,0
+RP-01,CS-03470,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-03,60,72,39,9,16,6,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03471,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2027-01-05,54,72,37,18,1,5,0,0,0,0,,,28,1,1,58,0,Synthetic,1
+RP-01,CS-03472,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03474,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-03,42,72,26,12,1,2,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03476,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-04,81,72,60,12,1,7,1,0,0,0,7,5,24,0,0,0,0,Synthetic,0
+RP-01,CS-03477,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2027-01-03,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03480,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-04,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+RP-01,CS-03483,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-07,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+RP-01,CS-03484,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-03,33,72,14,2,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03491,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-04,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03495,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-05,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03497,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-05,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03499,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03501,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,97,72,75,11,1,26,1,0,1,0,3,1,32,0,0,0,0,Synthetic,0
+RP-01,CS-03505,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,65,72,51,4,1,36,1,0,1,0,10,5,32,0,0,0,0,Synthetic,1
+RP-01,CS-03508,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2027-01-06,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03509,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-06,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03510,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-06,38,72,24,10,1,6,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03512,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-09,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+RP-01,CS-03514,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2027-01-11,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+RP-01,CS-03516,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03518,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03519,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+RP-01,CS-03521,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-10,51,72,38,18,1,13,0,0,0,0,5,3,28,1,1,73,0,Synthetic,1
+RP-01,CS-03524,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-08,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+RP-01,CS-03527,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-11,68,72,52,18,1,22,0,0,1,0,7,3,36,1,1,42,0,Synthetic,1
+RP-01,CS-03531,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-11,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+RP-01,CS-03532,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03535,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-13,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+RP-01,CS-03538,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-13,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+RP-01,CS-03544,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-10,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03547,Comparison,Simulated post,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-10,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03548,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-09,28,72,11,3,1,2,1,1,0,0,10,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03550,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-11,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03551,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-12,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+RP-01,CS-03552,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-10,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03554,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-10,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03558,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-13,63,72,46,24,1,16,1,0,1,1,3,2,36,1,1,30,0,Synthetic,1
+RP-01,CS-03559,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-10,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03560,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-10,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+RP-01,CS-03562,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-11,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03564,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-12,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03570,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-12,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+RP-01,CS-03572,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-12,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+RP-01,CS-03578,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-13,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03267,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-01,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+QW-02,CS-03278,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,62,72,45,1,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03282,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03285,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03286,Pilot,Baseline,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-01,40,72,24,5,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03288,Pilot,Baseline,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-06,183,72,163,131,17,3,1,0,0,1,2,3,24,0,0,0,0,Synthetic,0
+QW-02,CS-03289,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-04,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03290,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-06,159,72,140,107,1,23,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03293,Comparison,Baseline,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-02,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03294,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-02,67,72,52,3,32,5,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03296,Pilot,Baseline,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-02,59,72,40,12,1,19,1,0,1,0,4,3,32,0,0,0,0,Synthetic,1
+QW-02,CS-03297,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-06,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03300,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-02,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03301,Pilot,Baseline,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-03,74,72,52,9,29,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03304,Comparison,Baseline,SYN-20,Mindanao,Wash-02,Digital Appliances,Repair,1,2026-11-05,110,72,97,48,1,37,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03305,Pilot,Baseline,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-09,180,72,160,129,1,17,1,0,1,1,7,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03306,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-03,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03308,Pilot,Baseline,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-11-07,138,72,122,82,1,30,1,0,1,0,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03310,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03313,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-03,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03314,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,124,72,103,75,1,18,1,1,3,1,4,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03316,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-05,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03317,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-03,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03318,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-08,146,72,128,67,19,35,1,0,3,1,9,4,48,0,0,0,0,Synthetic,0
+QW-02,CS-03319,Comparison,Baseline,SYN-14,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-08,146,72,128,96,1,21,1,0,1,1,10,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03321,Pilot,Baseline,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-11-09,166,72,145,95,13,28,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03322,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,138,72,124,82,1,4,1,0,0,0,,4,24,0,0,0,0,Synthetic,0
+QW-02,CS-03323,Pilot,Baseline,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-07,119,72,100,73,16,5,1,0,0,1,8,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03324,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03325,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-05,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03326,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-10,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03327,Pilot,Baseline,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,69,72,50,7,1,31,0,0,1,0,9,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03328,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-06,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03329,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-05,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03330,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-05,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03331,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-05,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+QW-02,CS-03332,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-09,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03333,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-05,60,72,38,1,1,23,1,0,3,0,,,48,0,0,0,0,Synthetic,1
+QW-02,CS-03334,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-06,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03336,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-07,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+QW-02,CS-03337,Pilot,Baseline,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-10,151,72,136,101,1,25,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03338,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-09,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03339,Pilot,Baseline,SYN-07,North Luzon,Wash-02,Digital Appliances,Repair,1,2026-11-07,59,72,46,5,28,3,1,0,0,0,2,2,24,0,0,0,0,Synthetic,1
+QW-02,CS-03341,Pilot,Baseline,SYN-17,Mindanao,Wash-01,Digital Appliances,Repair,1,2026-11-09,130,72,110,99,1,3,1,0,0,1,9,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03344,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-05,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03346,Comparison,Baseline,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03347,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03348,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-08,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03349,Pilot,Baseline,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-07,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03350,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-10,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+QW-02,CS-03351,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-10,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+QW-02,CS-03352,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-07,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03353,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-07,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03354,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-07,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03356,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-11,125,72,104,57,1,37,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03358,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-08,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03361,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-08,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03362,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-08,32,72,14,1,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03365,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-09,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03366,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,148,72,130,97,1,27,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+QW-02,CS-03367,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-09,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03368,Pilot,Baseline,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-11-09,36,72,20,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03369,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-08,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03370,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-10,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03373,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03374,Pilot,Baseline,SYN-05,North Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-10,43,72,23,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03375,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-11,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+QW-02,CS-03376,Pilot,Baseline,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-10,45,72,32,5,1,18,1,0,2,0,9,4,40,0,0,0,0,Synthetic,1
+QW-02,CS-03377,Comparison,Baseline,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-10,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03378,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-11,68,72,48,10,1,29,0,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03379,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-16,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03381,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-15,155,72,134,108,1,19,1,0,2,1,4,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03382,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-14,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03384,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-13,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03387,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-11,39,72,18,6,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03388,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-12,70,72,48,9,23,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03390,Pilot,Baseline,SYN-19,Mindanao,Vision-02,Visual Display,Repair,1,2026-11-11,44,72,27,6,9,7,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03392,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-11,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03393,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-16,166,72,153,113,17,12,1,0,1,1,10,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03395,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-12,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03397,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-12,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03399,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+QW-02,CS-03400,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-15,123,72,110,71,14,20,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+QW-02,CS-03401,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-12,46,72,33,10,11,3,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03404,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-16,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03406,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-17,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03407,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-13,60,72,46,3,25,7,1,0,0,0,3,3,24,0,0,0,0,Synthetic,1
+QW-02,CS-03409,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-16,118,72,101,54,1,36,1,0,3,1,1,2,48,0,0,0,0,Synthetic,0
+QW-02,CS-03410,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,113,72,91,64,13,7,1,1,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03411,Pilot,Baseline,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-16,124,72,109,79,1,20,1,0,3,1,2,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03412,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,53,72,36,2,1,23,0,0,3,0,10,,48,0,0,0,0,Synthetic,1
+QW-02,CS-03413,Comparison,Baseline,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-14,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03416,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,32,72,17,4,1,7,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03417,Pilot,Baseline,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-18,126,72,106,77,1,19,1,0,1,1,2,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03420,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03421,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-16,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03422,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-17,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+QW-02,CS-03423,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-14,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03425,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03428,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,115,72,101,70,1,20,1,1,1,0,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03429,Pilot,Baseline,SYN-01,Metro Manila,Wash-02,Digital Appliances,Repair,1,2026-11-15,49,72,27,11,1,3,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03430,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+QW-02,CS-03431,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-16,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+QW-02,CS-03432,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-18,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03433,Comparison,Baseline,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-16,43,72,24,12,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03434,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-22,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+QW-02,CS-03435,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-18,90,72,74,11,22,34,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03436,Comparison,Baseline,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-16,40,72,18,7,1,2,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03437,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-20,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03438,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,114,72,98,86,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03439,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-16,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03440,Pilot,Baseline,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,39,72,22,5,1,7,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03442,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-16,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03443,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-21,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03446,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-17,35,72,20,7,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03447,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-21,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03449,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-22,159,72,140,68,31,35,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03450,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-17,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03451,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-17,55,72,37,11,1,14,1,0,1,0,,,32,0,0,0,0,Synthetic,1
+QW-02,CS-03453,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,116,72,94,78,1,7,1,0,0,1,2,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03455,Comparison,Baseline,SYN-04,Metro Manila,Vision-01,Visual Display,Repair,1,2026-11-18,39,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03456,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-18,43,72,30,12,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03460,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-18,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03461,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-18,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03463,Pilot,Baseline,SYN-09,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-23,142,72,127,85,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03464,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-20,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03466,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,203,72,182,124,24,26,1,0,3,1,8,4,48,0,0,0,0,Synthetic,0
+QW-02,CS-03467,Pilot,Baseline,SYN-07,North Luzon,Cool-01,Digital Appliances,Repair,1,2026-11-20,67,72,52,11,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03469,Pilot,Baseline,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-22,127,72,107,78,16,5,1,1,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03470,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-20,60,72,39,9,16,6,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03471,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-22,112,72,95,76,1,5,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03472,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03474,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-20,42,72,26,12,1,2,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03476,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-21,81,72,60,12,1,7,1,0,0,0,7,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03477,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-20,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03479,Comparison,Baseline,SYN-06,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-22,92,72,79,64,1,7,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03480,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-21,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03483,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-24,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+QW-02,CS-03484,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-20,33,72,14,2,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03487,Comparison,Baseline,SYN-04,Metro Manila,Cool-02,Digital Appliances,Repair,1,2026-11-21,41,72,22,12,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03490,Comparison,Baseline,SYN-12,South Luzon,Vision-01,Visual Display,Repair,1,2026-11-22,67,72,53,6,1,7,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03491,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-21,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03493,Pilot,Baseline,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-11-23,66,72,44,10,21,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03495,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-22,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03497,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-22,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03499,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03501,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,97,72,75,11,1,26,1,0,1,0,3,1,32,0,0,0,0,Synthetic,0
+QW-02,CS-03502,Comparison,Baseline,SYN-16,Visayas,Vision-01,Visual Display,Repair,1,2026-11-26,113,72,99,83,1,7,1,0,0,1,10,4,24,0,0,0,0,Synthetic,0
+QW-02,CS-03503,Comparison,Baseline,SYN-04,Metro Manila,Cool-01,Digital Appliances,Repair,1,2026-11-22,40,72,20,4,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03504,Pilot,Baseline,SYN-09,South Luzon,Vision-02,Visual Display,Repair,1,2026-11-23,36,72,19,3,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03505,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,65,72,51,4,1,36,1,0,1,0,10,5,32,0,0,0,0,Synthetic,1
+QW-02,CS-03508,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-23,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03509,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-23,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03510,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-23,38,72,24,10,1,6,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03512,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-26,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03514,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-28,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03516,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03517,Comparison,Baseline,SYN-16,Visayas,Cool-01,Digital Appliances,Repair,1,2026-11-23,34,72,21,9,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03518,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03519,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+QW-02,CS-03521,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-27,124,72,111,91,1,13,1,0,1,1,3,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03524,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-25,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+QW-02,CS-03527,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-28,110,72,94,60,1,22,1,0,2,1,5,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03530,Comparison,Baseline,SYN-08,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-26,67,72,52,1,1,38,1,1,3,0,,5,48,0,0,0,0,Synthetic,1
+QW-02,CS-03531,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-28,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+QW-02,CS-03532,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03535,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-30,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03537,Comparison,Baseline,SYN-10,South Luzon,Vision-02,Visual Display,Repair,1,2026-11-26,40,72,26,5,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03538,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-30,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03543,Pilot,Baseline,SYN-07,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-27,41,72,19,8,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03544,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-27,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03546,Pilot,Baseline,SYN-17,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-28,78,72,65,4,32,23,1,0,3,0,10,4,48,0,0,0,0,Synthetic,0
+QW-02,CS-03547,Comparison,Baseline,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-27,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03548,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-26,28,72,11,3,1,2,1,1,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03550,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-28,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03551,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-29,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03552,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-27,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03554,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-27,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03557,Pilot,Baseline,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-28,31,72,12,2,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03558,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-30,93,72,76,54,1,16,1,0,2,1,1,1,40,0,0,0,0,Synthetic,0
+QW-02,CS-03559,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-27,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03560,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-27,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03562,Comparison,Baseline,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-28,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03564,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-29,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03570,Comparison,Baseline,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-29,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03572,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-29,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03578,Comparison,Baseline,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-30,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03267,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-15,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+QW-02,CS-03278,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,62,72,45,1,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03282,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03285,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03286,Pilot,Simulated post,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-15,40,72,24,5,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03288,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-20,170,72,150,131,4,3,1,0,0,1,4,4,26,1,0,13,0,Synthetic,0
+QW-02,CS-03289,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-18,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03290,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-20,159,72,140,107,1,23,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03293,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-16,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03294,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-16,39,72,24,3,4,5,1,0,0,0,,,28,1,1,28,0,Synthetic,1
+QW-02,CS-03296,Pilot,Simulated post,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-12-16,59,72,40,12,1,19,1,0,1,0,4,3,32,0,0,0,0,Synthetic,1
+QW-02,CS-03297,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-20,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03300,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-16,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03301,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-17,49,72,27,9,4,2,1,0,0,0,10,5,28,1,1,25,0,Synthetic,1
+QW-02,CS-03304,Comparison,Simulated post,SYN-20,Mindanao,Wash-02,Digital Appliances,Repair,1,2026-12-19,110,72,97,48,1,37,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03305,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-23,180,72,160,129,1,17,1,0,1,1,7,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03306,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-17,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03308,Pilot,Simulated post,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-12-21,138,72,122,82,1,30,1,0,1,0,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03310,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03313,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-17,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03314,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,124,72,103,75,1,18,1,1,3,1,4,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03316,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-19,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03317,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-17,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03318,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-22,131,72,113,67,4,35,1,0,2,1,10,5,44,1,1,15,0,Synthetic,0
+QW-02,CS-03319,Comparison,Simulated post,SYN-14,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-22,146,72,128,96,1,21,1,0,1,1,10,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03321,Pilot,Simulated post,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-12-23,157,72,136,95,4,28,1,0,2,1,10,,44,1,1,9,0,Synthetic,0
+QW-02,CS-03322,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,138,72,124,82,1,4,1,0,0,0,,4,24,0,0,0,0,Synthetic,0
+QW-02,CS-03323,Pilot,Simulated post,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-12-21,107,72,88,73,4,5,1,0,0,1,8,5,28,1,1,12,0,Synthetic,0
+QW-02,CS-03324,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03325,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-19,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03326,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-24,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03327,Pilot,Simulated post,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,69,72,50,7,1,31,0,0,1,0,9,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03328,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-20,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03329,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-19,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03330,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-19,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03331,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-19,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+QW-02,CS-03332,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-23,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03333,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-12-19,60,72,38,1,1,23,1,0,3,0,,,48,0,0,0,0,Synthetic,1
+QW-02,CS-03334,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-20,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03336,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-21,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+QW-02,CS-03337,Pilot,Simulated post,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-24,151,72,136,101,1,25,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03338,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-23,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03339,Pilot,Simulated post,SYN-07,North Luzon,Wash-02,Digital Appliances,Repair,1,2026-12-21,35,72,22,5,4,3,1,0,0,0,4,3,28,1,1,24,0,Synthetic,1
+QW-02,CS-03341,Pilot,Simulated post,SYN-17,Mindanao,Wash-01,Digital Appliances,Repair,1,2026-12-23,130,72,110,99,1,3,1,0,0,1,9,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03344,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-19,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03346,Comparison,Simulated post,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03347,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03348,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-22,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03349,Pilot,Simulated post,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-21,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03350,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-24,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+QW-02,CS-03351,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-24,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+QW-02,CS-03352,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-21,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03353,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-21,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03354,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-21,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03356,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-25,125,72,104,57,1,37,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03358,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-22,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03361,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-22,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03362,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-22,32,72,14,1,1,4,1,0,0,0,9,4,28,1,1,0,0,Synthetic,1
+QW-02,CS-03365,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-23,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03366,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,148,72,130,97,1,27,1,0,1,1,,,36,1,1,0,0,Synthetic,0
+QW-02,CS-03367,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-23,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03368,Pilot,Simulated post,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-12-23,36,72,20,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03369,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-22,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03370,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-24,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03373,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03374,Pilot,Simulated post,SYN-05,North Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-24,43,72,23,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03375,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-25,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+QW-02,CS-03376,Pilot,Simulated post,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-24,45,72,32,5,1,18,1,0,2,0,9,4,40,0,0,0,0,Synthetic,1
+QW-02,CS-03377,Comparison,Simulated post,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-24,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03378,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-25,68,72,48,10,1,29,0,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03379,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-30,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03381,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-29,155,72,134,108,1,19,1,0,2,1,4,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03382,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-28,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+QW-02,CS-03384,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-27,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03387,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-25,39,72,18,6,1,2,1,0,0,0,8,5,28,1,1,0,0,Synthetic,1
+QW-02,CS-03388,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-26,51,72,29,9,4,6,1,0,0,0,,,26,1,0,19,0,Synthetic,1
+QW-02,CS-03390,Pilot,Simulated post,SYN-19,Mindanao,Vision-02,Visual Display,Repair,1,2026-12-25,39,72,22,6,4,7,0,0,0,0,,,28,1,1,5,0,Synthetic,1
+QW-02,CS-03392,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-25,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03393,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-30,153,72,140,113,4,12,1,0,1,1,10,5,34,1,0,13,0,Synthetic,0
+QW-02,CS-03395,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-26,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03397,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-26,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03399,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+QW-02,CS-03400,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-29,113,72,100,71,4,20,1,0,1,1,,,36,1,1,10,0,Synthetic,0
+QW-02,CS-03401,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-26,39,72,26,10,4,3,1,0,0,0,,,28,1,1,7,0,Synthetic,1
+QW-02,CS-03404,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-30,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03406,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-31,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03407,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-27,39,72,25,3,4,7,1,0,0,0,5,4,28,1,1,21,0,Synthetic,1
+QW-02,CS-03409,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-30,118,72,101,54,1,36,1,0,3,1,1,2,48,0,0,0,0,Synthetic,0
+QW-02,CS-03410,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,104,72,82,64,4,7,1,0,0,0,,,26,1,0,9,0,Synthetic,0
+QW-02,CS-03411,Pilot,Simulated post,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-12-30,124,72,109,79,1,20,1,0,3,1,2,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03412,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,53,72,36,2,1,23,0,0,3,0,10,,48,0,0,0,0,Synthetic,1
+QW-02,CS-03413,Comparison,Simulated post,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-28,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03416,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,32,72,17,4,1,7,1,0,0,0,9,5,28,1,1,0,0,Synthetic,1
+QW-02,CS-03417,Pilot,Simulated post,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2027-01-01,126,72,106,77,1,19,1,0,1,1,2,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03420,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03421,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-30,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03422,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-31,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+QW-02,CS-03423,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-28,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03425,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03428,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,115,72,101,70,1,20,1,1,0,0,10,5,28,1,1,0,0,Synthetic,0
+QW-02,CS-03429,Pilot,Simulated post,SYN-01,Metro Manila,Wash-02,Digital Appliances,Repair,1,2026-12-29,49,72,27,11,1,3,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03430,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+QW-02,CS-03431,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-30,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+QW-02,CS-03432,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-01,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+QW-02,CS-03433,Comparison,Simulated post,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-30,43,72,24,12,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03434,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-05,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+QW-02,CS-03435,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-01,90,72,74,11,22,34,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+QW-02,CS-03436,Comparison,Simulated post,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-30,40,72,18,7,1,2,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03437,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-03,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03438,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,114,72,98,86,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03439,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-30,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03440,Pilot,Simulated post,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,39,72,22,5,1,7,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03442,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-30,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03443,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-04,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03446,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-31,35,72,20,7,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03447,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-04,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03449,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-05,132,72,113,68,4,35,1,0,2,1,,,44,1,1,27,0,Synthetic,0
+QW-02,CS-03450,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-12-31,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03451,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-31,55,72,37,11,1,14,1,0,1,0,,,32,0,0,0,0,Synthetic,1
+QW-02,CS-03453,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,116,72,94,78,1,7,1,0,0,1,2,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03455,Comparison,Simulated post,SYN-04,Metro Manila,Vision-01,Visual Display,Repair,1,2027-01-01,39,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03456,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-01,43,72,30,12,1,4,1,0,0,0,10,5,28,1,1,0,0,Synthetic,1
+QW-02,CS-03460,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-01,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03461,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-01,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03463,Pilot,Simulated post,SYN-09,South Luzon,Cool-02,Digital Appliances,Repair,1,2027-01-06,142,72,127,85,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03464,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-03,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03466,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,183,72,162,124,4,26,1,0,2,1,10,5,44,1,1,20,0,Synthetic,0
+QW-02,CS-03467,Pilot,Simulated post,SYN-07,North Luzon,Cool-01,Digital Appliances,Repair,1,2027-01-03,67,72,52,11,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03469,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2027-01-05,115,72,95,78,4,5,1,1,0,1,,,28,1,1,12,0,Synthetic,0
+QW-02,CS-03470,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-03,48,72,27,9,4,6,1,1,0,0,9,5,26,1,0,12,0,Synthetic,1
+QW-02,CS-03471,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2027-01-05,112,72,95,76,1,5,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03472,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03474,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-03,42,72,26,12,1,2,1,0,0,0,9,4,26,1,0,0,0,Synthetic,1
+QW-02,CS-03476,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-04,81,72,60,12,1,7,1,0,0,0,7,5,24,0,0,0,0,Synthetic,0
+QW-02,CS-03477,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2027-01-03,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03479,Comparison,Simulated post,SYN-06,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-05,92,72,79,64,1,7,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+QW-02,CS-03480,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-04,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03483,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-07,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+QW-02,CS-03484,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-03,33,72,14,2,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03487,Comparison,Simulated post,SYN-04,Metro Manila,Cool-02,Digital Appliances,Repair,1,2027-01-04,41,72,22,12,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03490,Comparison,Simulated post,SYN-12,South Luzon,Vision-01,Visual Display,Repair,1,2027-01-05,67,72,53,6,1,7,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03491,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-04,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03493,Pilot,Simulated post,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2027-01-06,49,72,27,10,4,7,1,0,0,0,10,5,28,1,1,17,0,Synthetic,1
+QW-02,CS-03495,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-05,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03497,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-05,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03499,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03501,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,97,72,75,11,1,26,1,0,1,0,3,1,32,0,0,0,0,Synthetic,0
+QW-02,CS-03502,Comparison,Simulated post,SYN-16,Visayas,Vision-01,Visual Display,Repair,1,2027-01-09,113,72,99,83,1,7,1,0,0,1,10,4,24,0,0,0,0,Synthetic,0
+QW-02,CS-03503,Comparison,Simulated post,SYN-04,Metro Manila,Cool-01,Digital Appliances,Repair,1,2027-01-05,40,72,20,4,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03504,Pilot,Simulated post,SYN-09,South Luzon,Vision-02,Visual Display,Repair,1,2027-01-06,36,72,19,3,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03505,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,65,72,51,4,1,36,1,0,1,0,10,5,34,1,0,0,0,Synthetic,1
+QW-02,CS-03508,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2027-01-06,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03509,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-06,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03510,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-06,38,72,24,10,1,6,1,0,0,0,9,5,28,1,1,0,0,Synthetic,1
+QW-02,CS-03512,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-09,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+QW-02,CS-03514,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2027-01-11,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+QW-02,CS-03516,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03517,Comparison,Simulated post,SYN-16,Visayas,Cool-01,Digital Appliances,Repair,1,2027-01-06,34,72,21,9,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03518,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03519,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+QW-02,CS-03521,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-10,124,72,111,91,1,13,1,0,1,1,3,2,32,0,0,0,0,Synthetic,0
+QW-02,CS-03524,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-08,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+QW-02,CS-03527,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-11,110,72,94,60,1,22,1,0,2,1,5,2,40,0,0,0,0,Synthetic,0
+QW-02,CS-03530,Comparison,Simulated post,SYN-08,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-09,67,72,52,1,1,38,1,1,3,0,,5,48,0,0,0,0,Synthetic,1
+QW-02,CS-03531,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-11,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+QW-02,CS-03532,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03535,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-13,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+QW-02,CS-03537,Comparison,Simulated post,SYN-10,South Luzon,Vision-02,Visual Display,Repair,1,2027-01-09,40,72,26,5,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03538,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-13,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+QW-02,CS-03543,Pilot,Simulated post,SYN-07,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-10,41,72,19,8,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03544,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-10,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03546,Pilot,Simulated post,SYN-17,Mindanao,Vision-01,Visual Display,Repair,1,2027-01-11,50,72,37,4,4,23,1,0,2,0,10,5,44,1,1,28,0,Synthetic,1
+QW-02,CS-03547,Comparison,Simulated post,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-10,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03548,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-09,28,72,11,3,1,2,0,0,0,0,10,5,28,1,1,0,0,Synthetic,1
+QW-02,CS-03550,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-11,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03551,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-12,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+QW-02,CS-03552,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-10,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03554,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-10,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03557,Pilot,Simulated post,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-11,31,72,12,2,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03558,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-13,93,72,76,54,1,16,1,0,2,1,1,1,40,0,0,0,0,Synthetic,0
+QW-02,CS-03559,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-10,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03560,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-10,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+QW-02,CS-03562,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-11,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03564,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-12,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03570,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-12,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+QW-02,CS-03572,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-12,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+QW-02,CS-03578,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-13,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03258,Comparison,Baseline,SYN-10,South Luzon,Vision-02,Visual Display,Product Delivery,0,2026-11-01,125,96,121,0,0,0,1,0,0,0,10,4,18,0,0,0,0,Synthetic,0
+CR-03,CS-03267,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-01,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+CR-03,CS-03278,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,62,72,45,1,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03282,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03284,Comparison,Baseline,SYN-14,Visayas,Galaxy A-01,Mobile,Installation Services,0,2026-11-01,77,48,73,0,0,0,1,0,1,0,4,3,26,0,0,0,0,Synthetic,0
+CR-03,CS-03285,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-01,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03286,Pilot,Baseline,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-01,40,72,24,5,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03288,Pilot,Baseline,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-06,183,72,163,131,17,3,1,0,0,1,2,3,24,0,0,0,0,Synthetic,0
+CR-03,CS-03289,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-04,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03290,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-06,159,72,140,107,1,23,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03293,Comparison,Baseline,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-02,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03294,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-02,67,72,52,3,32,5,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03295,Pilot,Baseline,SYN-07,North Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2026-11-01,29,48,27,0,0,11,0,0,1,0,9,5,26,0,0,0,0,Synthetic,1
+CR-03,CS-03296,Pilot,Baseline,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-02,59,72,40,12,1,19,1,0,1,0,4,3,32,0,0,0,0,Synthetic,1
+CR-03,CS-03297,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-06,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03300,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-02,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03301,Pilot,Baseline,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-03,74,72,52,9,29,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03302,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-02,Mobile,Installation Services,0,2026-11-01,30,48,26,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03304,Comparison,Baseline,SYN-20,Mindanao,Wash-02,Digital Appliances,Repair,1,2026-11-05,110,72,97,48,1,37,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03305,Pilot,Baseline,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-09,180,72,160,129,1,17,1,0,1,1,7,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03306,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-03,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03307,Pilot,Baseline,SYN-01,Metro Manila,Galaxy A-01,Mobile,Installation Services,0,2026-11-04,77,48,73,0,0,0,1,0,1,0,9,5,26,0,0,0,0,Synthetic,0
+CR-03,CS-03308,Pilot,Baseline,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-11-07,138,72,122,82,1,30,1,0,1,0,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03309,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-02,Mobile,Samsung Care+,0,2026-11-01,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03310,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03311,Pilot,Baseline,SYN-11,South Luzon,Vision-01,Visual Display,Online Store Support,0,2026-11-01,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03312,Pilot,Baseline,SYN-11,South Luzon,Cool-02,Digital Appliances,Product Delivery,0,2026-11-06,125,96,121,0,0,0,1,0,3,0,9,4,42,0,0,0,0,Synthetic,0
+CR-03,CS-03313,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-03,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03314,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,124,72,103,75,1,18,1,1,3,1,4,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03315,Pilot,Baseline,SYN-01,Metro Manila,Cool-02,Digital Appliances,Product Delivery,0,2026-11-07,125,96,121,0,0,0,1,0,0,0,,,18,0,0,0,0,Synthetic,0
+CR-03,CS-03316,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-05,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03317,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-03,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03318,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-08,146,72,128,67,19,35,1,0,3,1,9,4,48,0,0,0,0,Synthetic,0
+CR-03,CS-03319,Comparison,Baseline,SYN-14,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-08,146,72,128,96,1,21,1,0,1,1,10,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03320,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Installation Services,0,2026-11-06,77,48,73,0,0,0,1,0,3,0,9,4,42,0,0,0,0,Synthetic,0
+CR-03,CS-03321,Pilot,Baseline,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-11-09,166,72,145,95,13,28,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03322,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,138,72,124,82,1,4,1,0,0,0,,4,24,0,0,0,0,Synthetic,0
+CR-03,CS-03323,Pilot,Baseline,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-07,119,72,100,73,16,5,1,0,0,1,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03324,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-08,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03325,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-05,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03326,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-10,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03327,Pilot,Baseline,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-06,69,72,50,7,1,31,0,0,1,0,9,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03328,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-06,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03329,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-05,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03330,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-05,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03331,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-05,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+CR-03,CS-03332,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-09,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03333,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-05,60,72,38,1,1,23,1,0,3,0,,,48,0,0,0,0,Synthetic,1
+CR-03,CS-03334,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-06,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03335,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-02,Mobile,Online Store Support,0,2026-11-04,2,48,0,0,0,0,0,0,0,0,2,2,18,0,0,0,0,Synthetic,1
+CR-03,CS-03336,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-07,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+CR-03,CS-03337,Pilot,Baseline,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-10,151,72,136,101,1,25,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03338,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-09,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+CR-03,CS-03339,Pilot,Baseline,SYN-07,North Luzon,Wash-02,Digital Appliances,Repair,1,2026-11-07,59,72,46,5,28,3,1,0,0,0,2,2,24,0,0,0,0,Synthetic,1
+CR-03,CS-03340,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Installation Services,0,2026-11-05,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03341,Pilot,Baseline,SYN-17,Mindanao,Wash-01,Digital Appliances,Repair,1,2026-11-09,130,72,110,99,1,3,1,0,0,1,9,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03342,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-01,Mobile,Installation Services,0,2026-11-05,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03343,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Installation Services,0,2026-11-05,30,48,26,0,0,0,0,0,0,0,10,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03344,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-05,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03345,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Samsung Care+,0,2026-11-06,29,48,27,0,0,11,1,0,2,0,9,4,34,0,0,0,0,Synthetic,1
+CR-03,CS-03346,Comparison,Baseline,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03347,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-06,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03348,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-08,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03349,Pilot,Baseline,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-07,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03350,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-10,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+CR-03,CS-03351,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-10,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+CR-03,CS-03352,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-07,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03353,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-07,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03354,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-07,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03355,Pilot,Baseline,SYN-11,South Luzon,Galaxy A-02,Mobile,Product Delivery,0,2026-11-07,27,96,23,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03356,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-11,125,72,104,57,1,37,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03357,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Warranty Support,0,2026-11-06,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03358,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-08,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03359,Comparison,Baseline,SYN-06,North Luzon,Galaxy S-02,Mobile,Samsung Care+,0,2026-11-06,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03360,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Warranty Support,0,2026-11-06,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03361,Pilot,Baseline,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-08,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03362,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-08,32,72,14,1,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03363,Comparison,Baseline,SYN-20,Mindanao,Vision-02,Visual Display,Warranty Support,0,2026-11-06,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03364,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2026-11-07,29,48,27,0,0,11,1,0,1,0,8,,26,0,0,0,0,Synthetic,1
+CR-03,CS-03365,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-09,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03366,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,148,72,130,97,1,27,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+CR-03,CS-03367,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-09,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03368,Pilot,Baseline,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-11-09,36,72,20,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03369,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-08,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03370,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-10,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03371,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-11-07,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03372,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Installation Services,0,2026-11-08,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03373,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03374,Pilot,Baseline,SYN-05,North Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-10,43,72,23,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03375,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-11,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+CR-03,CS-03376,Pilot,Baseline,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-11-10,45,72,32,5,1,18,1,0,2,0,9,4,40,0,0,0,0,Synthetic,1
+CR-03,CS-03377,Comparison,Baseline,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-10,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03378,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-11,68,72,48,10,1,29,0,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03379,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-16,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03380,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Online Store Support,0,2026-11-08,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03381,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-15,155,72,134,108,1,19,1,0,2,1,4,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03382,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-14,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03383,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-01,Mobile,Online Store Support,0,2026-11-08,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03384,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-13,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03385,Pilot,Baseline,SYN-13,Visayas,Wash-02,Digital Appliances,Samsung Care+,0,2026-11-10,29,48,27,0,0,11,1,0,1,0,5,3,26,0,0,0,0,Synthetic,1
+CR-03,CS-03386,Comparison,Baseline,SYN-20,Mindanao,Galaxy S-01,Mobile,Online Store Support,0,2026-11-10,29,48,27,0,0,11,1,0,1,0,10,4,26,0,0,0,0,Synthetic,1
+CR-03,CS-03387,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-11,39,72,18,6,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03388,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-12,70,72,48,9,23,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03389,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-01,Mobile,Installation Services,0,2026-11-10,30,48,26,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03390,Pilot,Baseline,SYN-19,Mindanao,Vision-02,Visual Display,Repair,1,2026-11-11,44,72,27,6,9,7,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03391,Comparison,Baseline,SYN-20,Mindanao,Wash-02,Digital Appliances,Installation Services,0,2026-11-10,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03392,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-11,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03393,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-16,166,72,153,113,17,12,1,0,1,1,10,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03394,Pilot,Baseline,SYN-13,Visayas,Galaxy A-02,Mobile,Remote Service,0,2026-11-10,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03395,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-12,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03396,Pilot,Baseline,SYN-15,Visayas,Galaxy S-02,Mobile,Remote Service,0,2026-11-11,29,48,27,0,0,11,1,0,1,0,9,4,26,0,0,0,0,Synthetic,1
+CR-03,CS-03397,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-12,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03398,Pilot,Baseline,SYN-03,Metro Manila,Vision-01,Visual Display,Product Delivery,0,2026-11-11,27,96,23,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03399,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+CR-03,CS-03400,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-15,123,72,110,71,14,20,1,0,2,1,,,40,0,0,0,0,Synthetic,0
+CR-03,CS-03401,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-12,46,72,33,10,11,3,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03402,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-01,Mobile,Installation Services,0,2026-11-11,30,48,26,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03403,Pilot,Baseline,SYN-13,Visayas,Galaxy A-01,Mobile,Online Store Support,0,2026-11-11,29,48,27,0,0,11,1,0,3,0,1,1,42,0,0,0,0,Synthetic,1
+CR-03,CS-03404,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-16,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03405,Comparison,Baseline,SYN-06,North Luzon,Wash-02,Digital Appliances,Warranty Support,0,2026-11-11,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03406,Comparison,Baseline,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-17,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03407,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-13,60,72,46,3,25,7,1,0,0,0,3,3,24,0,0,0,0,Synthetic,1
+CR-03,CS-03408,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2026-11-11,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03409,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-16,118,72,101,54,1,36,1,0,3,1,1,2,48,0,0,0,0,Synthetic,0
+CR-03,CS-03410,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,113,72,91,64,13,7,1,1,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03411,Pilot,Baseline,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-16,124,72,109,79,1,20,1,0,3,1,2,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03412,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-13,53,72,36,2,1,23,0,0,3,0,10,,48,0,0,0,0,Synthetic,1
+CR-03,CS-03413,Comparison,Baseline,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-11-14,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03414,Comparison,Baseline,SYN-16,Visayas,Galaxy S-02,Mobile,Product Delivery,0,2026-11-17,125,96,121,0,0,0,1,0,2,0,10,4,34,0,0,0,0,Synthetic,0
+CR-03,CS-03415,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Remote Service,0,2026-11-13,29,48,27,0,0,11,1,0,2,0,,,34,0,0,0,0,Synthetic,1
+CR-03,CS-03416,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,32,72,17,4,1,7,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03417,Pilot,Baseline,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-18,126,72,106,77,1,19,1,0,1,1,2,2,32,0,0,0,0,Synthetic,0
+CR-03,CS-03418,Comparison,Baseline,SYN-12,South Luzon,Vision-02,Visual Display,Online Store Support,0,2026-11-12,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03419,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-11-12,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03420,Pilot,Baseline,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-13,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03421,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-16,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03422,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-17,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+CR-03,CS-03423,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-14,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03424,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2026-11-13,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03425,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03426,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Remote Service,0,2026-11-14,29,48,27,0,0,11,0,0,1,0,10,4,26,0,0,0,0,Synthetic,1
+CR-03,CS-03427,Comparison,Baseline,SYN-06,North Luzon,Vision-02,Visual Display,Installation Services,0,2026-11-16,77,48,73,0,0,0,1,0,2,0,9,4,34,0,0,0,0,Synthetic,0
+CR-03,CS-03428,Pilot,Baseline,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-18,115,72,101,70,1,20,1,1,1,0,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03429,Pilot,Baseline,SYN-01,Metro Manila,Wash-02,Digital Appliances,Repair,1,2026-11-15,49,72,27,11,1,3,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03430,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-16,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+CR-03,CS-03431,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-16,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+CR-03,CS-03432,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-18,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03433,Comparison,Baseline,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-16,43,72,24,12,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03434,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-22,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+CR-03,CS-03435,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-18,90,72,74,11,22,34,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03436,Comparison,Baseline,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-16,40,72,18,7,1,2,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03437,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-20,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+CR-03,CS-03438,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,114,72,98,86,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03439,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-16,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03440,Pilot,Baseline,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-16,39,72,22,5,1,7,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03441,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-01,Mobile,Product Delivery,0,2026-11-15,27,96,23,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03442,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-16,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03443,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-21,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03444,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2026-11-15,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03445,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Online Store Support,0,2026-11-15,2,48,0,0,0,0,0,0,0,0,8,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03446,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-17,35,72,20,7,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03447,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-21,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03448,Comparison,Baseline,SYN-14,Visayas,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-11-15,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03449,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-22,159,72,140,68,31,35,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03450,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-17,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03451,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-11-17,55,72,37,11,1,14,1,0,1,0,,,32,0,0,0,0,Synthetic,1
+CR-03,CS-03452,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-01,Mobile,Online Store Support,0,2026-11-16,29,48,27,0,0,11,1,0,2,0,8,5,34,0,0,0,0,Synthetic,1
+CR-03,CS-03453,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,116,72,94,78,1,7,1,0,0,1,2,1,24,0,0,0,0,Synthetic,0
+CR-03,CS-03454,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Returns and Cancellations,0,2026-11-17,29,48,27,0,0,11,1,0,2,0,10,,34,0,0,0,0,Synthetic,1
+CR-03,CS-03455,Comparison,Baseline,SYN-04,Metro Manila,Vision-01,Visual Display,Repair,1,2026-11-18,39,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03456,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-18,43,72,30,12,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03457,Comparison,Baseline,SYN-16,Visayas,Galaxy Z-01,Mobile,Samsung Care+,0,2026-11-17,29,48,27,0,0,11,0,0,1,0,9,,26,0,0,0,0,Synthetic,1
+CR-03,CS-03458,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-01,Mobile,Returns and Cancellations,0,2026-11-16,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03459,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-02,Mobile,Product Delivery,0,2026-11-17,27,96,23,0,0,0,0,0,0,0,7,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03460,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-18,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03461,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-18,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03462,Comparison,Baseline,SYN-20,Mindanao,Galaxy S-02,Mobile,Samsung Care+,0,2026-11-17,2,48,0,0,0,0,0,0,0,0,7,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03463,Pilot,Baseline,SYN-09,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-11-23,142,72,127,85,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03464,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-20,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03465,Comparison,Baseline,SYN-16,Visayas,Vision-02,Visual Display,Returns and Cancellations,0,2026-11-17,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03466,Pilot,Baseline,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,203,72,182,124,24,26,1,0,3,1,8,4,48,0,0,0,0,Synthetic,0
+CR-03,CS-03467,Pilot,Baseline,SYN-07,North Luzon,Cool-01,Digital Appliances,Repair,1,2026-11-20,67,72,52,11,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03468,Pilot,Baseline,SYN-01,Metro Manila,Wash-02,Digital Appliances,Installation Services,0,2026-11-18,30,48,26,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03469,Pilot,Baseline,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2026-11-22,127,72,107,78,16,5,1,1,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03470,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-20,60,72,39,9,16,6,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03471,Pilot,Baseline,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-11-22,112,72,95,76,1,5,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03472,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-19,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03473,Pilot,Baseline,SYN-15,Visayas,Galaxy Z-01,Mobile,Online Store Support,0,2026-11-18,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03474,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-20,42,72,26,12,1,2,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03475,Comparison,Baseline,SYN-02,Metro Manila,Galaxy S-02,Mobile,Samsung Care+,0,2026-11-18,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03476,Pilot,Baseline,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-21,81,72,60,12,1,7,1,0,0,0,7,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03477,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-11-20,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03478,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Remote Service,0,2026-11-18,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03479,Comparison,Baseline,SYN-06,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-22,92,72,79,64,1,7,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03480,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-21,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03481,Pilot,Baseline,SYN-19,Mindanao,Galaxy A-02,Mobile,Online Store Support,0,2026-11-18,2,48,0,0,0,0,0,0,0,0,,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03482,Comparison,Baseline,SYN-12,South Luzon,Vision-02,Visual Display,Product Delivery,0,2026-11-23,125,96,121,0,0,0,1,0,0,0,9,5,18,0,0,0,0,Synthetic,0
+CR-03,CS-03483,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-24,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+CR-03,CS-03484,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-20,33,72,14,2,1,7,0,0,0,0,8,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03485,Comparison,Baseline,SYN-14,Visayas,Galaxy A-02,Mobile,Samsung Care+,0,2026-11-19,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03486,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-02,Mobile,Warranty Support,0,2026-11-19,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03487,Comparison,Baseline,SYN-04,Metro Manila,Cool-02,Digital Appliances,Repair,1,2026-11-21,41,72,22,12,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03488,Pilot,Baseline,SYN-09,South Luzon,Galaxy Z-01,Mobile,Returns and Cancellations,0,2026-11-19,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03489,Pilot,Baseline,SYN-13,Visayas,Galaxy S-01,Mobile,Samsung Care+,0,2026-11-19,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03490,Comparison,Baseline,SYN-12,South Luzon,Vision-01,Visual Display,Repair,1,2026-11-22,67,72,53,6,1,7,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03491,Pilot,Baseline,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-21,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03492,Pilot,Baseline,SYN-15,Visayas,Vision-02,Visual Display,Remote Service,0,2026-11-19,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03493,Pilot,Baseline,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-11-23,66,72,44,10,21,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03494,Comparison,Baseline,SYN-10,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2026-11-20,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03495,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-11-22,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03496,Comparison,Baseline,SYN-10,South Luzon,Galaxy A-01,Mobile,Online Store Support,0,2026-11-20,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03497,Comparison,Baseline,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-11-22,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03498,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-02,Mobile,Samsung Care+,0,2026-11-20,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03499,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-11-21,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03500,Comparison,Baseline,SYN-18,Mindanao,Wash-02,Digital Appliances,Online Store Support,0,2026-11-20,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03501,Pilot,Baseline,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,97,72,75,11,1,26,1,0,1,0,3,1,32,0,0,0,0,Synthetic,0
+CR-03,CS-03502,Comparison,Baseline,SYN-16,Visayas,Vision-01,Visual Display,Repair,1,2026-11-26,113,72,99,83,1,7,1,0,0,1,10,4,24,0,0,0,0,Synthetic,0
+CR-03,CS-03503,Comparison,Baseline,SYN-04,Metro Manila,Cool-01,Digital Appliances,Repair,1,2026-11-22,40,72,20,4,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03504,Pilot,Baseline,SYN-09,South Luzon,Vision-02,Visual Display,Repair,1,2026-11-23,36,72,19,3,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03505,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,65,72,51,4,1,36,1,0,1,0,10,5,32,0,0,0,0,Synthetic,1
+CR-03,CS-03506,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-02,Mobile,Warranty Support,0,2026-11-21,2,48,0,0,0,0,0,0,0,0,10,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03507,Comparison,Baseline,SYN-10,South Luzon,Galaxy A-02,Mobile,Returns and Cancellations,0,2026-11-21,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03508,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-11-23,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03509,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-23,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03510,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-23,38,72,24,10,1,6,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03511,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-02,Mobile,Installation Services,0,2026-11-22,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03512,Comparison,Baseline,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-11-26,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03513,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-02,Mobile,Returns and Cancellations,0,2026-11-22,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03514,Comparison,Baseline,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-11-28,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03515,Pilot,Baseline,SYN-11,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2026-11-22,2,48,0,0,0,0,0,0,0,0,,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03516,Comparison,Baseline,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03517,Comparison,Baseline,SYN-16,Visayas,Cool-01,Digital Appliances,Repair,1,2026-11-23,34,72,21,9,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03518,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-24,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03519,Comparison,Baseline,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-24,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+CR-03,CS-03520,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Online Store Support,0,2026-11-22,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03521,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-27,124,72,111,91,1,13,1,0,1,1,3,2,32,0,0,0,0,Synthetic,0
+CR-03,CS-03522,Pilot,Baseline,SYN-01,Metro Manila,Galaxy S-01,Mobile,Warranty Support,0,2026-11-22,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03523,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-01,Mobile,Installation Services,0,2026-11-24,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03524,Comparison,Baseline,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-25,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+CR-03,CS-03525,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-02,Mobile,Returns and Cancellations,0,2026-11-23,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03526,Comparison,Baseline,SYN-06,North Luzon,Galaxy Z-01,Mobile,Product Delivery,0,2026-11-24,27,96,23,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03527,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-28,110,72,94,60,1,22,1,0,2,1,5,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03528,Pilot,Baseline,SYN-13,Visayas,Vision-01,Visual Display,Remote Service,0,2026-11-23,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03529,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-01,Mobile,Warranty Support,0,2026-11-23,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03530,Comparison,Baseline,SYN-08,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-26,67,72,52,1,1,38,1,1,3,0,,5,48,0,0,0,0,Synthetic,1
+CR-03,CS-03531,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-28,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+CR-03,CS-03532,Pilot,Baseline,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-11-26,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03533,Comparison,Baseline,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2026-11-24,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03535,Pilot,Baseline,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-30,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+CR-03,CS-03536,Comparison,Baseline,SYN-16,Visayas,Vision-01,Visual Display,Warranty Support,0,2026-11-24,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03537,Comparison,Baseline,SYN-10,South Luzon,Vision-02,Visual Display,Repair,1,2026-11-26,40,72,26,5,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03538,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-11-30,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03539,Pilot,Baseline,SYN-01,Metro Manila,Vision-01,Visual Display,Warranty Support,0,2026-11-24,2,48,0,0,0,0,0,0,0,0,8,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03541,Pilot,Baseline,SYN-11,South Luzon,Cool-02,Digital Appliances,Online Store Support,0,2026-11-26,29,48,27,0,0,11,1,0,1,0,10,5,26,0,0,0,0,Synthetic,1
+CR-03,CS-03543,Pilot,Baseline,SYN-07,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-27,41,72,19,8,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03544,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-27,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03545,Comparison,Baseline,SYN-16,Visayas,Galaxy A-02,Mobile,Samsung Care+,0,2026-11-25,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03546,Pilot,Baseline,SYN-17,Mindanao,Vision-01,Visual Display,Repair,1,2026-11-28,78,72,65,4,32,23,1,0,3,0,10,4,48,0,0,0,0,Synthetic,0
+CR-03,CS-03547,Comparison,Baseline,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-11-27,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03548,Pilot,Baseline,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-11-26,28,72,11,3,1,2,1,1,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03549,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-01,Mobile,Remote Service,0,2026-11-25,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03550,Comparison,Baseline,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-28,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03551,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-29,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03552,Comparison,Baseline,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-11-27,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03553,Comparison,Baseline,SYN-14,Visayas,Galaxy A-02,Mobile,Returns and Cancellations,0,2026-11-26,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03554,Comparison,Baseline,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-11-27,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03555,Pilot,Baseline,SYN-17,Mindanao,Galaxy A-01,Mobile,Online Store Support,0,2026-11-26,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03557,Pilot,Baseline,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-11-28,31,72,12,2,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03558,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-11-30,93,72,76,54,1,16,1,0,2,1,1,1,40,0,0,0,0,Synthetic,0
+CR-03,CS-03559,Comparison,Baseline,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-27,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03560,Comparison,Baseline,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-11-27,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03561,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Remote Service,0,2026-11-27,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03562,Comparison,Baseline,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2026-11-28,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03563,Pilot,Baseline,SYN-09,South Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2026-11-27,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03564,Comparison,Baseline,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-11-29,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03565,Pilot,Baseline,SYN-17,Mindanao,Galaxy S-02,Mobile,Installation Services,0,2026-11-28,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03567,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-01,Mobile,Remote Service,0,2026-11-27,2,48,0,0,0,0,0,0,0,0,8,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03569,Comparison,Baseline,SYN-12,South Luzon,Galaxy A-02,Mobile,Online Store Support,0,2026-11-27,2,48,0,0,0,0,0,0,0,0,7,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03570,Comparison,Baseline,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2026-11-29,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03572,Comparison,Baseline,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-11-29,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03573,Pilot,Baseline,SYN-15,Visayas,Cool-02,Digital Appliances,Installation Services,0,2026-11-30,30,48,26,0,0,0,0,0,3,0,,4,42,0,0,0,0,Synthetic,1
+CR-03,CS-03578,Comparison,Baseline,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2026-11-30,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03579,Pilot,Baseline,SYN-07,North Luzon,Wash-01,Digital Appliances,Returns and Cancellations,0,2026-11-29,29,48,27,0,0,11,0,0,3,0,10,4,42,0,0,0,0,Synthetic,1
+CR-03,CS-03580,Pilot,Baseline,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Installation Services,0,2026-11-30,30,48,26,0,0,0,0,0,0,0,0,1,18,0,0,0,0,Synthetic,1
+CR-03,CS-03581,Pilot,Baseline,SYN-05,North Luzon,Cool-01,Digital Appliances,Returns and Cancellations,0,2026-11-29,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03582,Pilot,Baseline,SYN-17,Mindanao,Galaxy Z-02,Mobile,Remote Service,0,2026-11-29,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03585,Comparison,Baseline,SYN-08,North Luzon,Galaxy S-02,Mobile,Warranty Support,0,2026-11-29,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03590,Comparison,Baseline,SYN-12,South Luzon,Galaxy Z-02,Mobile,Warranty Support,0,2026-11-29,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03596,Comparison,Baseline,SYN-06,North Luzon,Galaxy A-02,Mobile,Online Store Support,0,2026-11-30,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03599,Pilot,Baseline,SYN-05,North Luzon,Galaxy A-01,Mobile,Samsung Care+,0,2026-11-30,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03600,Comparison,Baseline,SYN-08,North Luzon,Galaxy A-02,Mobile,Samsung Care+,0,2026-11-30,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03258,Comparison,Simulated post,SYN-10,South Luzon,Vision-02,Visual Display,Product Delivery,0,2026-12-15,125,96,121,0,0,0,1,0,0,0,10,4,18,0,0,0,0,Synthetic,0
+CR-03,CS-03267,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-15,93,72,74,1,23,17,1,0,2,0,10,4,40,0,0,0,0,Synthetic,0
+CR-03,CS-03278,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,61,72,44,1,1,6,1,0,0,0,,,28,1,1,1,0,Synthetic,1
+CR-03,CS-03282,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,181,72,166,74,25,27,1,0,2,1,,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03284,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-01,Mobile,Installation Services,0,2026-12-15,77,48,73,0,0,0,1,0,1,0,4,3,26,0,0,0,0,Synthetic,0
+CR-03,CS-03285,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-15,42,72,22,8,1,6,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03286,Pilot,Simulated post,SYN-15,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-15,39,72,23,5,1,6,0,0,0,0,8,4,28,1,1,1,0,Synthetic,1
+CR-03,CS-03288,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-20,183,72,163,131,17,3,1,0,0,1,2,3,24,0,0,0,0,Synthetic,0
+CR-03,CS-03289,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-18,108,72,88,68,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03290,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-20,142,72,123,107,1,6,1,0,1,1,10,5,36,1,1,17,0,Synthetic,0
+CR-03,CS-03293,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-16,69,72,47,5,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03294,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-16,67,72,52,3,32,5,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03295,Pilot,Simulated post,SYN-07,North Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2026-12-15,24,48,22,0,0,6,0,0,0,0,10,5,22,1,1,5,0,Synthetic,1
+CR-03,CS-03296,Pilot,Simulated post,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2026-12-16,46,72,27,12,1,6,0,0,0,0,6,4,28,1,1,13,0,Synthetic,1
+CR-03,CS-03297,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-20,151,72,130,117,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03300,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-16,43,72,22,8,1,7,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03301,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-17,74,72,52,9,29,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03302,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-02,Mobile,Installation Services,0,2026-12-15,30,48,26,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03304,Comparison,Simulated post,SYN-20,Mindanao,Wash-02,Digital Appliances,Repair,1,2026-12-19,110,72,97,48,1,37,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03305,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-02,Mobile,Repair,1,2026-12-23,169,72,149,129,1,6,1,0,1,1,7,5,34,1,0,11,0,Synthetic,0
+CR-03,CS-03306,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-17,40,72,20,7,1,4,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03307,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy A-01,Mobile,Installation Services,0,2026-12-18,77,48,73,0,0,0,0,0,0,0,10,5,22,1,1,0,0,Synthetic,0
+CR-03,CS-03308,Pilot,Simulated post,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-12-21,114,72,98,82,1,6,1,0,0,0,10,5,28,1,1,24,0,Synthetic,0
+CR-03,CS-03309,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-02,Mobile,Samsung Care+,0,2026-12-15,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03310,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,100,72,80,59,1,13,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03311,Pilot,Simulated post,SYN-11,South Luzon,Vision-01,Visual Display,Online Store Support,0,2026-12-15,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03312,Pilot,Simulated post,SYN-11,South Luzon,Cool-02,Digital Appliances,Product Delivery,0,2026-12-20,125,96,121,0,0,0,1,0,3,0,9,4,44,1,0,0,0,Synthetic,0
+CR-03,CS-03313,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-17,41,72,25,8,1,6,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03314,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,112,72,91,75,1,6,1,1,1,1,6,4,36,1,1,12,0,Synthetic,0
+CR-03,CS-03315,Pilot,Simulated post,SYN-01,Metro Manila,Cool-02,Digital Appliances,Product Delivery,0,2026-12-21,125,96,121,0,0,0,1,0,0,0,,,18,0,0,0,0,Synthetic,0
+CR-03,CS-03316,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-19,66,72,44,1,26,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03317,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-17,37,72,20,10,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03318,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-22,146,72,128,67,19,35,1,0,3,1,9,4,48,0,0,0,0,Synthetic,0
+CR-03,CS-03319,Comparison,Simulated post,SYN-14,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-22,146,72,128,96,1,21,1,0,1,1,10,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03320,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Installation Services,0,2026-12-20,77,48,73,0,0,0,1,0,3,0,9,4,42,0,0,0,0,Synthetic,0
+CR-03,CS-03321,Pilot,Simulated post,SYN-07,North Luzon,Wash-01,Digital Appliances,Repair,1,2026-12-23,144,72,123,95,13,6,1,0,1,1,10,,36,1,1,22,0,Synthetic,0
+CR-03,CS-03322,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,138,72,124,82,1,4,1,0,0,0,,4,24,0,0,0,0,Synthetic,0
+CR-03,CS-03323,Pilot,Simulated post,SYN-17,Mindanao,Galaxy A-01,Mobile,Repair,1,2026-12-21,119,72,100,73,16,5,1,0,0,1,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03324,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2026-12-22,133,72,117,76,12,22,1,0,3,1,1,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03325,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-19,49,72,36,4,1,20,1,0,1,0,10,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03326,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-24,160,72,141,103,1,33,1,0,1,1,9,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03327,Pilot,Simulated post,SYN-05,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-20,44,72,25,7,1,6,0,0,1,0,10,5,34,1,0,25,0,Synthetic,1
+CR-03,CS-03328,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-20,68,72,47,2,1,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03329,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-19,33,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03330,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-19,36,72,16,6,1,4,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03331,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-19,41,72,22,9,1,4,1,0,0,0,1,1,24,0,0,0,0,Synthetic,1
+CR-03,CS-03332,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-23,131,72,110,60,1,38,1,0,1,1,5,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03333,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2026-12-19,43,72,21,1,1,6,0,0,1,0,,,36,1,1,17,0,Synthetic,1
+CR-03,CS-03334,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-20,67,72,52,4,32,5,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03335,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-02,Mobile,Online Store Support,0,2026-12-18,2,48,0,0,0,0,0,0,0,0,2,2,18,0,0,0,0,Synthetic,1
+CR-03,CS-03336,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-21,60,72,45,3,1,6,1,0,0,0,6,2,24,0,0,0,0,Synthetic,1
+CR-03,CS-03337,Pilot,Simulated post,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-24,132,72,117,101,1,6,1,0,1,1,3,4,36,1,1,19,0,Synthetic,0
+CR-03,CS-03338,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-23,112,72,96,82,1,5,1,0,0,1,3,1,24,0,0,0,0,Synthetic,0
+CR-03,CS-03339,Pilot,Simulated post,SYN-07,North Luzon,Wash-02,Digital Appliances,Repair,1,2026-12-21,59,72,46,5,28,3,1,0,0,0,2,2,24,0,0,0,0,Synthetic,1
+CR-03,CS-03340,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Installation Services,0,2026-12-19,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03341,Pilot,Simulated post,SYN-17,Mindanao,Wash-01,Digital Appliances,Repair,1,2026-12-23,130,72,110,99,1,3,1,0,0,1,9,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03342,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-01,Mobile,Installation Services,0,2026-12-19,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03343,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Installation Services,0,2026-12-19,30,48,26,0,0,0,0,0,0,0,10,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03344,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-19,38,72,20,8,1,2,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03345,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Samsung Care+,0,2026-12-20,29,48,27,0,0,11,1,0,2,0,9,4,34,0,0,0,0,Synthetic,1
+CR-03,CS-03346,Comparison,Simulated post,SYN-06,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,183,72,163,117,1,33,1,0,1,0,10,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03347,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-20,30,72,14,2,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03348,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-22,73,72,55,8,1,7,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03349,Pilot,Simulated post,SYN-11,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-21,39,72,18,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03350,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-24,126,72,106,73,1,23,1,0,2,1,8,,40,0,0,0,0,Synthetic,0
+CR-03,CS-03351,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-24,130,72,112,88,1,20,1,0,2,1,2,3,40,0,0,0,0,Synthetic,0
+CR-03,CS-03352,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-21,42,72,22,7,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03353,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-21,34,72,18,4,1,5,0,0,0,0,9,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03354,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-21,38,72,19,1,1,6,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03355,Pilot,Simulated post,SYN-11,South Luzon,Galaxy A-02,Mobile,Product Delivery,0,2026-12-21,27,96,23,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03356,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-25,125,72,104,57,1,37,1,0,1,0,9,5,32,0,0,0,0,Synthetic,0
+CR-03,CS-03357,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Warranty Support,0,2026-12-20,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03358,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-22,34,72,20,7,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03359,Comparison,Simulated post,SYN-06,North Luzon,Galaxy S-02,Mobile,Samsung Care+,0,2026-12-20,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03360,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Warranty Support,0,2026-12-20,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03361,Pilot,Simulated post,SYN-15,Visayas,Galaxy A-02,Mobile,Repair,1,2026-12-22,43,72,22,12,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03362,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-22,32,72,14,1,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03363,Comparison,Simulated post,SYN-20,Mindanao,Vision-02,Visual Display,Warranty Support,0,2026-12-20,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03364,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2026-12-21,29,48,27,0,0,11,1,0,1,0,8,,26,0,0,0,0,Synthetic,1
+CR-03,CS-03365,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-23,36,72,18,4,1,4,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03366,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,127,72,109,97,1,6,1,0,0,1,,,28,1,1,21,0,Synthetic,0
+CR-03,CS-03367,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-23,35,72,18,5,1,4,1,1,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03368,Pilot,Simulated post,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2026-12-23,36,72,20,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03369,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-22,36,72,21,9,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03370,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-24,63,72,44,10,21,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03371,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-12-21,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03372,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Installation Services,0,2026-12-22,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03373,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,158,72,145,104,1,32,1,0,3,1,10,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03374,Pilot,Simulated post,SYN-05,North Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-24,43,72,23,11,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03375,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-02,Mobile,Repair,1,2026-12-25,62,72,48,6,1,32,1,0,2,0,10,5,40,0,0,0,0,Synthetic,1
+CR-03,CS-03376,Pilot,Simulated post,SYN-13,Visayas,Cool-02,Digital Appliances,Repair,1,2026-12-24,45,72,32,5,1,18,1,0,2,0,9,4,40,0,0,0,0,Synthetic,1
+CR-03,CS-03377,Comparison,Simulated post,SYN-10,South Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-24,43,72,25,7,11,3,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03378,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-25,45,72,25,10,1,6,0,0,0,0,10,5,28,1,1,23,0,Synthetic,1
+CR-03,CS-03379,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2026-12-30,175,72,157,124,16,6,1,0,0,1,10,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03380,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Online Store Support,0,2026-12-22,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03381,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2026-12-29,142,72,121,108,1,6,1,0,0,1,6,3,28,1,1,13,0,Synthetic,0
+CR-03,CS-03382,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-28,139,72,118,83,1,26,1,0,1,1,,,32,0,0,0,0,Synthetic,0
+CR-03,CS-03383,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-01,Mobile,Online Store Support,0,2026-12-22,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03384,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-27,110,72,90,51,1,28,1,0,3,1,5,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03385,Pilot,Simulated post,SYN-13,Visayas,Wash-02,Digital Appliances,Samsung Care+,0,2026-12-24,24,48,22,0,0,6,0,0,0,0,7,4,22,1,1,5,0,Synthetic,1
+CR-03,CS-03386,Comparison,Simulated post,SYN-20,Mindanao,Galaxy S-01,Mobile,Online Store Support,0,2026-12-24,29,48,27,0,0,11,1,0,1,0,10,4,26,0,0,0,0,Synthetic,1
+CR-03,CS-03387,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-25,39,72,18,6,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03388,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2026-12-26,70,72,48,9,23,6,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03389,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-01,Mobile,Installation Services,0,2026-12-24,30,48,26,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03390,Pilot,Simulated post,SYN-19,Mindanao,Vision-02,Visual Display,Repair,1,2026-12-25,43,72,26,6,9,6,1,1,0,0,,,28,1,1,1,0,Synthetic,1
+CR-03,CS-03391,Comparison,Simulated post,SYN-20,Mindanao,Wash-02,Digital Appliances,Installation Services,0,2026-12-24,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03392,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-25,33,72,16,7,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03393,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2026-12-30,160,72,147,113,17,6,1,0,1,1,10,5,34,1,0,6,0,Synthetic,0
+CR-03,CS-03394,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-02,Mobile,Remote Service,0,2026-12-24,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03395,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2026-12-26,38,72,24,10,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03396,Pilot,Simulated post,SYN-15,Visayas,Galaxy S-02,Mobile,Remote Service,0,2026-12-25,24,48,22,0,0,6,0,0,0,0,10,5,22,1,1,5,0,Synthetic,1
+CR-03,CS-03397,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-26,38,72,22,7,1,7,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03398,Pilot,Simulated post,SYN-03,Metro Manila,Vision-01,Visual Display,Product Delivery,0,2026-12-25,27,96,23,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03399,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,180,72,166,143,1,14,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+CR-03,CS-03400,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-29,109,72,96,71,14,6,1,0,0,1,,,28,1,1,14,0,Synthetic,0
+CR-03,CS-03401,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-26,46,72,33,10,11,3,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03402,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-01,Mobile,Installation Services,0,2026-12-25,30,48,26,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03403,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-01,Mobile,Online Store Support,0,2026-12-25,24,48,22,0,0,6,0,0,1,0,3,2,30,1,1,5,0,Synthetic,1
+CR-03,CS-03404,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-30,104,72,91,77,1,4,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03405,Comparison,Simulated post,SYN-06,North Luzon,Wash-02,Digital Appliances,Warranty Support,0,2026-12-25,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03406,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-01,Mobile,Repair,1,2026-12-31,133,72,112,98,1,6,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03407,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-27,59,72,45,3,25,6,1,0,0,0,3,3,28,1,1,1,0,Synthetic,1
+CR-03,CS-03408,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2026-12-25,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03409,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Repair,1,2026-12-30,88,72,71,54,1,6,1,0,1,1,3,3,36,1,1,30,0,Synthetic,0
+CR-03,CS-03410,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,112,72,90,64,13,6,1,1,0,0,,,26,1,0,1,0,Synthetic,0
+CR-03,CS-03411,Pilot,Simulated post,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2026-12-30,124,72,109,79,1,20,1,0,3,1,2,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03412,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-27,36,72,19,2,1,6,0,0,1,0,10,,36,1,1,17,0,Synthetic,1
+CR-03,CS-03413,Comparison,Simulated post,SYN-20,Mindanao,Galaxy S-01,Mobile,Repair,1,2026-12-28,64,72,48,10,25,2,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03414,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-02,Mobile,Product Delivery,0,2026-12-31,125,96,121,0,0,0,1,0,2,0,10,4,34,0,0,0,0,Synthetic,0
+CR-03,CS-03415,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Remote Service,0,2026-12-27,24,48,22,0,0,6,0,0,0,0,,,22,1,1,5,0,Synthetic,1
+CR-03,CS-03416,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,31,72,16,4,1,6,1,0,0,0,9,5,28,1,1,1,0,Synthetic,1
+CR-03,CS-03417,Pilot,Simulated post,SYN-19,Mindanao,Vision-01,Visual Display,Repair,1,2027-01-01,113,72,93,77,1,6,1,0,0,1,4,3,28,1,1,13,0,Synthetic,0
+CR-03,CS-03418,Comparison,Simulated post,SYN-12,South Luzon,Vision-02,Visual Display,Online Store Support,0,2026-12-26,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03419,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-12-26,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03420,Pilot,Simulated post,SYN-11,South Luzon,Galaxy S-02,Mobile,Repair,1,2026-12-27,28,72,11,3,1,2,0,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03421,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-30,102,72,88,52,6,24,1,0,3,1,,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03422,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-31,122,72,105,60,1,34,1,0,3,1,4,2,48,0,0,0,0,Synthetic,0
+CR-03,CS-03423,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-01,Mobile,Repair,1,2026-12-28,39,72,21,7,1,5,0,0,0,0,,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03424,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2026-12-27,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03425,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,60,72,41,1,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03426,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Remote Service,0,2026-12-28,29,48,27,0,0,11,0,0,1,0,10,4,26,0,0,0,0,Synthetic,1
+CR-03,CS-03427,Comparison,Simulated post,SYN-06,North Luzon,Vision-02,Visual Display,Installation Services,0,2026-12-30,77,48,73,0,0,0,1,0,2,0,9,4,34,0,0,0,0,Synthetic,0
+CR-03,CS-03428,Pilot,Simulated post,SYN-13,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-01,101,72,87,70,1,6,1,1,0,0,10,5,28,1,1,14,0,Synthetic,0
+CR-03,CS-03429,Pilot,Simulated post,SYN-01,Metro Manila,Wash-02,Digital Appliances,Repair,1,2026-12-29,49,72,27,11,1,3,0,0,0,0,,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03430,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Repair,1,2026-12-30,63,72,48,5,1,39,0,0,2,0,6,2,40,0,0,0,0,Synthetic,1
+CR-03,CS-03431,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-01,Mobile,Repair,1,2026-12-30,58,72,43,1,13,16,1,0,2,0,8,4,40,0,0,0,0,Synthetic,1
+CR-03,CS-03432,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-01,126,72,108,50,30,22,1,0,3,0,6,3,48,0,0,0,0,Synthetic,0
+CR-03,CS-03433,Comparison,Simulated post,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-30,43,72,24,12,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03434,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-05,184,72,167,116,1,39,1,0,3,1,0,1,48,0,0,0,0,Synthetic,0
+CR-03,CS-03435,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-01,62,72,46,11,22,6,1,0,0,0,10,5,28,1,1,28,0,Synthetic,1
+CR-03,CS-03436,Comparison,Simulated post,SYN-12,South Luzon,Cool-02,Digital Appliances,Repair,1,2026-12-30,40,72,18,7,1,2,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03437,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-03,129,72,112,94,1,13,1,0,1,1,,2,32,0,0,0,0,Synthetic,0
+CR-03,CS-03438,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,114,72,98,86,1,5,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03439,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2026-12-30,39,72,20,7,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03440,Pilot,Simulated post,SYN-07,North Luzon,Galaxy S-01,Mobile,Repair,1,2026-12-30,38,72,21,5,1,6,0,0,0,0,10,5,26,1,0,1,0,Synthetic,1
+CR-03,CS-03441,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-01,Mobile,Product Delivery,0,2026-12-29,27,96,23,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03442,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-02,Mobile,Repair,1,2026-12-30,44,72,23,8,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03443,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-04,157,72,138,80,29,17,1,0,3,1,7,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03444,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2026-12-29,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03445,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Online Store Support,0,2026-12-29,2,48,0,0,0,0,0,0,0,0,8,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03446,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-02,Mobile,Repair,1,2026-12-31,34,72,19,7,1,6,0,0,0,0,8,4,28,1,1,1,0,Synthetic,1
+CR-03,CS-03447,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-04,133,72,116,106,1,2,1,0,0,0,8,5,24,0,0,0,0,Synthetic,0
+CR-03,CS-03448,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-01,Mobile,Returns and Cancellations,0,2026-12-29,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03449,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-05,130,72,111,68,31,6,1,0,1,1,,,36,1,1,29,0,Synthetic,0
+CR-03,CS-03450,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-02,Mobile,Repair,1,2026-12-31,38,72,20,9,1,3,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03451,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-01,Mobile,Repair,1,2026-12-31,47,72,29,11,1,6,0,0,0,0,,,28,1,1,8,0,Synthetic,1
+CR-03,CS-03452,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-01,Mobile,Online Store Support,0,2026-12-30,29,48,27,0,0,11,1,0,2,0,8,5,34,0,0,0,0,Synthetic,1
+CR-03,CS-03453,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,115,72,93,78,1,6,1,0,0,1,2,1,28,1,1,1,0,Synthetic,0
+CR-03,CS-03454,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-02,Mobile,Returns and Cancellations,0,2026-12-31,24,48,22,0,0,6,1,0,2,0,10,,36,1,0,5,0,Synthetic,1
+CR-03,CS-03455,Comparison,Simulated post,SYN-04,Metro Manila,Vision-01,Visual Display,Repair,1,2027-01-01,39,72,20,10,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03456,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-01,43,72,30,12,1,4,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03457,Comparison,Simulated post,SYN-16,Visayas,Galaxy Z-01,Mobile,Samsung Care+,0,2026-12-31,29,48,27,0,0,11,0,0,1,0,9,,26,0,0,0,0,Synthetic,1
+CR-03,CS-03458,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-01,Mobile,Returns and Cancellations,0,2026-12-30,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03459,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-02,Mobile,Product Delivery,0,2026-12-31,27,96,23,0,0,0,0,0,0,0,7,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03460,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-01,38,72,18,11,1,3,0,0,0,0,7,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03461,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-01,41,72,24,12,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03462,Comparison,Simulated post,SYN-20,Mindanao,Galaxy S-02,Mobile,Samsung Care+,0,2026-12-31,2,48,0,0,0,0,0,0,0,0,7,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03463,Pilot,Simulated post,SYN-09,South Luzon,Cool-02,Digital Appliances,Repair,1,2027-01-06,142,72,127,85,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03464,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-03,74,72,56,2,1,17,1,0,1,0,9,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03465,Comparison,Simulated post,SYN-16,Visayas,Vision-02,Visual Display,Returns and Cancellations,0,2026-12-31,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03466,Pilot,Simulated post,SYN-09,South Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,203,72,182,124,24,26,1,0,3,1,8,4,48,0,0,0,0,Synthetic,0
+CR-03,CS-03467,Pilot,Simulated post,SYN-07,North Luzon,Cool-01,Digital Appliances,Repair,1,2027-01-03,67,72,52,11,1,4,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03468,Pilot,Simulated post,SYN-01,Metro Manila,Wash-02,Digital Appliances,Installation Services,0,2027-01-01,30,48,26,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03469,Pilot,Simulated post,SYN-13,Visayas,Galaxy A-01,Mobile,Repair,1,2027-01-05,127,72,107,78,16,5,1,1,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03470,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-03,60,72,39,9,16,6,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03471,Pilot,Simulated post,SYN-19,Mindanao,Galaxy Z-02,Mobile,Repair,1,2027-01-05,112,72,95,76,1,5,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03472,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-02,36,72,21,8,1,3,1,0,0,0,8,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03473,Pilot,Simulated post,SYN-15,Visayas,Galaxy Z-01,Mobile,Online Store Support,0,2027-01-01,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03474,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-03,42,72,26,12,1,2,1,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03475,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy S-02,Mobile,Samsung Care+,0,2027-01-01,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03476,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-04,80,72,59,12,1,6,1,0,0,0,7,5,26,1,0,1,0,Synthetic,0
+CR-03,CS-03477,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-01,Mobile,Repair,1,2027-01-03,51,72,36,10,12,4,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03478,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Remote Service,0,2027-01-01,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03479,Comparison,Simulated post,SYN-06,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-05,92,72,79,64,1,7,1,0,0,1,,,24,0,0,0,0,Synthetic,0
+CR-03,CS-03480,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-04,83,72,65,10,8,38,1,0,2,0,3,2,40,0,0,0,0,Synthetic,0
+CR-03,CS-03481,Pilot,Simulated post,SYN-19,Mindanao,Galaxy A-02,Mobile,Online Store Support,0,2027-01-01,2,48,0,0,0,0,0,0,0,0,,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03482,Comparison,Simulated post,SYN-12,South Luzon,Vision-02,Visual Display,Product Delivery,0,2027-01-06,125,96,121,0,0,0,1,0,0,0,9,5,18,0,0,0,0,Synthetic,0
+CR-03,CS-03483,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-07,109,72,89,62,1,18,1,0,3,1,4,1,48,0,0,0,0,Synthetic,0
+CR-03,CS-03484,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-03,32,72,13,2,1,6,0,0,0,0,8,4,26,1,0,1,0,Synthetic,1
+CR-03,CS-03485,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-02,Mobile,Samsung Care+,0,2027-01-02,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03486,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-02,Mobile,Warranty Support,0,2027-01-02,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03487,Comparison,Simulated post,SYN-04,Metro Manila,Cool-02,Digital Appliances,Repair,1,2027-01-04,41,72,22,12,1,2,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03488,Pilot,Simulated post,SYN-09,South Luzon,Galaxy Z-01,Mobile,Returns and Cancellations,0,2027-01-02,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03489,Pilot,Simulated post,SYN-13,Visayas,Galaxy S-01,Mobile,Samsung Care+,0,2027-01-02,2,48,0,0,0,0,0,0,0,0,10,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03490,Comparison,Simulated post,SYN-12,South Luzon,Vision-01,Visual Display,Repair,1,2027-01-05,67,72,53,6,1,7,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03491,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-04,34,72,16,1,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03492,Pilot,Simulated post,SYN-15,Visayas,Vision-02,Visual Display,Remote Service,0,2027-01-02,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03493,Pilot,Simulated post,SYN-13,Visayas,Vision-01,Visual Display,Repair,1,2027-01-06,65,72,43,10,21,6,1,0,0,0,10,5,28,1,1,1,0,Synthetic,1
+CR-03,CS-03494,Comparison,Simulated post,SYN-10,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2027-01-03,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03495,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Repair,1,2027-01-05,45,72,27,12,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03496,Comparison,Simulated post,SYN-10,South Luzon,Galaxy A-01,Mobile,Online Store Support,0,2027-01-03,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03497,Comparison,Simulated post,SYN-18,Mindanao,Galaxy A-01,Mobile,Repair,1,2027-01-05,54,72,38,2,23,7,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03498,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-02,Mobile,Samsung Care+,0,2027-01-03,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03499,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Repair,1,2027-01-04,38,72,22,5,1,5,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03500,Comparison,Simulated post,SYN-18,Mindanao,Wash-02,Digital Appliances,Online Store Support,0,2027-01-03,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03501,Pilot,Simulated post,SYN-07,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,77,72,55,11,1,6,1,0,0,0,5,2,28,1,1,20,0,Synthetic,0
+CR-03,CS-03502,Comparison,Simulated post,SYN-16,Visayas,Vision-01,Visual Display,Repair,1,2027-01-09,113,72,99,83,1,7,1,0,0,1,10,4,24,0,0,0,0,Synthetic,0
+CR-03,CS-03503,Comparison,Simulated post,SYN-04,Metro Manila,Cool-01,Digital Appliances,Repair,1,2027-01-05,40,72,20,4,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03504,Pilot,Simulated post,SYN-09,South Luzon,Vision-02,Visual Display,Repair,1,2027-01-06,36,72,19,3,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03505,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,35,72,21,4,1,6,1,0,1,0,10,5,34,1,0,30,0,Synthetic,1
+CR-03,CS-03506,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-02,Mobile,Warranty Support,0,2027-01-04,2,48,0,0,0,0,0,0,0,0,10,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03507,Comparison,Simulated post,SYN-10,South Luzon,Galaxy A-02,Mobile,Returns and Cancellations,0,2027-01-04,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03508,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Repair,1,2027-01-06,38,72,24,7,1,4,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03509,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-06,37,72,22,7,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03510,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-06,38,72,24,10,1,6,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03511,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-02,Mobile,Installation Services,0,2027-01-05,30,48,26,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03512,Comparison,Simulated post,SYN-20,Mindanao,Galaxy A-02,Mobile,Repair,1,2027-01-09,90,72,74,55,1,12,1,0,3,1,10,,48,0,0,0,0,Synthetic,0
+CR-03,CS-03513,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-02,Mobile,Returns and Cancellations,0,2027-01-05,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03514,Comparison,Simulated post,SYN-18,Mindanao,Galaxy Z-01,Mobile,Repair,1,2027-01-11,143,72,130,94,1,24,1,0,3,0,8,5,48,0,0,0,0,Synthetic,0
+CR-03,CS-03515,Pilot,Simulated post,SYN-11,South Luzon,Galaxy Z-01,Mobile,Warranty Support,0,2027-01-05,2,48,0,0,0,0,0,0,0,0,,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03516,Comparison,Simulated post,SYN-18,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,22,10,1,2,1,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03517,Comparison,Simulated post,SYN-16,Visayas,Cool-01,Digital Appliances,Repair,1,2027-01-06,34,72,21,9,1,3,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03518,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-07,42,72,26,9,1,7,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03519,Comparison,Simulated post,SYN-08,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-07,59,72,39,4,1,29,0,0,1,0,,5,32,0,0,0,0,Synthetic,1
+CR-03,CS-03520,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Online Store Support,0,2027-01-05,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03521,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-10,117,72,104,91,1,6,1,0,0,1,5,3,28,1,1,7,0,Synthetic,0
+CR-03,CS-03522,Pilot,Simulated post,SYN-01,Metro Manila,Galaxy S-01,Mobile,Warranty Support,0,2027-01-05,2,48,0,0,0,0,0,0,0,0,9,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03523,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-01,Mobile,Installation Services,0,2027-01-07,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03524,Comparison,Simulated post,SYN-12,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-08,30,72,17,4,1,6,1,1,0,0,4,3,24,0,0,0,0,Synthetic,1
+CR-03,CS-03525,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-02,Mobile,Returns and Cancellations,0,2027-01-06,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03526,Comparison,Simulated post,SYN-06,North Luzon,Galaxy Z-01,Mobile,Product Delivery,0,2027-01-07,27,96,23,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03527,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-11,94,72,78,60,1,6,1,0,0,1,7,3,28,1,1,16,0,Synthetic,0
+CR-03,CS-03528,Pilot,Simulated post,SYN-13,Visayas,Vision-01,Visual Display,Remote Service,0,2027-01-06,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03529,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-01,Mobile,Warranty Support,0,2027-01-06,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03530,Comparison,Simulated post,SYN-08,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-09,67,72,52,1,1,38,1,1,3,0,,5,48,0,0,0,0,Synthetic,1
+CR-03,CS-03531,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-11,122,72,107,63,1,32,1,0,2,1,9,5,40,0,0,0,0,Synthetic,0
+CR-03,CS-03532,Pilot,Simulated post,SYN-07,North Luzon,Galaxy A-02,Mobile,Repair,1,2027-01-09,41,72,25,9,1,5,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03533,Comparison,Simulated post,SYN-02,Metro Manila,Galaxy A-02,Mobile,Online Store Support,0,2027-01-07,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03535,Pilot,Simulated post,SYN-05,North Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-13,149,72,136,125,1,6,1,0,0,1,5,1,24,0,0,0,0,Synthetic,0
+CR-03,CS-03536,Comparison,Simulated post,SYN-16,Visayas,Vision-01,Visual Display,Warranty Support,0,2027-01-07,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03537,Comparison,Simulated post,SYN-10,South Luzon,Vision-02,Visual Display,Repair,1,2027-01-09,40,72,26,5,1,6,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03538,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-02,Mobile,Repair,1,2027-01-13,144,72,128,93,1,21,1,0,1,1,10,4,32,0,0,0,0,Synthetic,0
+CR-03,CS-03539,Pilot,Simulated post,SYN-01,Metro Manila,Vision-01,Visual Display,Warranty Support,0,2027-01-07,2,48,0,0,0,0,0,0,0,0,8,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03541,Pilot,Simulated post,SYN-11,South Luzon,Cool-02,Digital Appliances,Online Store Support,0,2027-01-09,24,48,22,0,0,6,0,0,0,0,10,5,22,1,1,5,0,Synthetic,1
+CR-03,CS-03543,Pilot,Simulated post,SYN-07,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-10,41,72,19,8,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03544,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-10,42,72,21,8,1,2,0,0,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03545,Comparison,Simulated post,SYN-16,Visayas,Galaxy A-02,Mobile,Samsung Care+,0,2027-01-08,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03546,Pilot,Simulated post,SYN-17,Mindanao,Vision-01,Visual Display,Repair,1,2027-01-11,61,72,48,4,32,6,1,0,1,0,10,5,36,1,1,17,0,Synthetic,1
+CR-03,CS-03547,Comparison,Simulated post,SYN-06,North Luzon,Galaxy Z-02,Mobile,Repair,1,2027-01-10,34,72,14,1,1,4,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03548,Pilot,Simulated post,SYN-19,Mindanao,Galaxy S-02,Mobile,Repair,1,2027-01-09,28,72,11,3,1,2,1,1,0,0,10,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03549,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-01,Mobile,Remote Service,0,2027-01-08,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03550,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-11,60,72,39,12,11,5,1,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03551,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-12,64,72,49,5,1,36,1,0,1,0,,4,32,0,0,0,0,Synthetic,1
+CR-03,CS-03552,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy Z-01,Mobile,Repair,1,2027-01-10,28,72,13,1,1,5,1,1,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03553,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-02,Mobile,Returns and Cancellations,0,2027-01-09,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03554,Comparison,Simulated post,SYN-10,South Luzon,Galaxy S-02,Mobile,Repair,1,2027-01-10,25,72,9,1,1,2,1,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03555,Pilot,Simulated post,SYN-17,Mindanao,Galaxy A-01,Mobile,Online Store Support,0,2027-01-09,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03557,Pilot,Simulated post,SYN-05,North Luzon,Vision-01,Visual Display,Repair,1,2027-01-11,31,72,12,2,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03558,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-01,Mobile,Repair,1,2027-01-13,93,72,76,54,1,16,1,0,2,1,1,1,40,0,0,0,0,Synthetic,0
+CR-03,CS-03559,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-10,26,72,13,2,1,5,0,0,0,0,9,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03560,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy S-02,Mobile,Repair,1,2027-01-10,29,72,16,5,1,6,1,0,0,0,,5,24,0,0,0,0,Synthetic,1
+CR-03,CS-03561,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Remote Service,0,2027-01-10,2,48,0,0,0,0,0,0,0,0,,,18,0,0,0,0,Synthetic,1
+CR-03,CS-03562,Comparison,Simulated post,SYN-14,Visayas,Galaxy A-02,Mobile,Repair,1,2027-01-11,29,72,13,1,1,4,0,0,0,0,9,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03563,Pilot,Simulated post,SYN-09,South Luzon,Galaxy S-02,Mobile,Returns and Cancellations,0,2027-01-10,2,48,0,0,0,0,0,0,0,0,10,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03564,Comparison,Simulated post,SYN-04,Metro Manila,Galaxy A-01,Mobile,Repair,1,2027-01-12,37,72,21,5,1,3,0,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03565,Pilot,Simulated post,SYN-17,Mindanao,Galaxy S-02,Mobile,Installation Services,0,2027-01-11,30,48,26,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03567,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-01,Mobile,Remote Service,0,2027-01-10,2,48,0,0,0,0,0,0,0,0,8,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03569,Comparison,Simulated post,SYN-12,South Luzon,Galaxy A-02,Mobile,Online Store Support,0,2027-01-10,2,48,0,0,0,0,0,0,0,0,7,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03570,Comparison,Simulated post,SYN-16,Visayas,Galaxy S-02,Mobile,Repair,1,2027-01-12,56,72,40,5,21,4,1,0,0,0,10,4,24,0,0,0,0,Synthetic,1
+CR-03,CS-03572,Comparison,Simulated post,SYN-14,Visayas,Galaxy Z-01,Mobile,Repair,1,2027-01-12,33,72,20,4,1,5,0,0,0,0,,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03573,Pilot,Simulated post,SYN-15,Visayas,Cool-02,Digital Appliances,Installation Services,0,2027-01-13,30,48,26,0,0,0,0,0,1,0,,5,30,1,1,0,0,Synthetic,1
+CR-03,CS-03578,Comparison,Simulated post,SYN-14,Visayas,Galaxy S-01,Mobile,Repair,1,2027-01-13,39,72,18,3,1,4,1,0,0,0,10,,24,0,0,0,0,Synthetic,1
+CR-03,CS-03579,Pilot,Simulated post,SYN-07,North Luzon,Wash-01,Digital Appliances,Returns and Cancellations,0,2027-01-12,24,48,22,0,0,6,0,0,1,0,10,5,30,1,1,5,0,Synthetic,1
+CR-03,CS-03580,Pilot,Simulated post,SYN-03,Metro Manila,Galaxy Z-01,Mobile,Installation Services,0,2027-01-13,30,48,26,0,0,0,0,0,0,0,0,1,18,0,0,0,0,Synthetic,1
+CR-03,CS-03581,Pilot,Simulated post,SYN-05,North Luzon,Cool-01,Digital Appliances,Returns and Cancellations,0,2027-01-12,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03582,Pilot,Simulated post,SYN-17,Mindanao,Galaxy Z-02,Mobile,Remote Service,0,2027-01-12,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03585,Comparison,Simulated post,SYN-08,North Luzon,Galaxy S-02,Mobile,Warranty Support,0,2027-01-12,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03590,Comparison,Simulated post,SYN-12,South Luzon,Galaxy Z-02,Mobile,Warranty Support,0,2027-01-12,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03596,Comparison,Simulated post,SYN-06,North Luzon,Galaxy A-02,Mobile,Online Store Support,0,2027-01-13,2,48,0,0,0,0,0,0,0,0,9,5,18,0,0,0,0,Synthetic,1
+CR-03,CS-03599,Pilot,Simulated post,SYN-05,North Luzon,Galaxy A-01,Mobile,Samsung Care+,0,2027-01-13,2,48,0,0,0,0,0,0,0,0,,4,18,0,0,0,0,Synthetic,1
+CR-03,CS-03600,Comparison,Simulated post,SYN-08,North Luzon,Galaxy A-02,Mobile,Samsung Care+,0,2027-01-13,2,48,0,0,0,0,0,0,0,0,9,4,18,0,0,0,0,Synthetic,1
